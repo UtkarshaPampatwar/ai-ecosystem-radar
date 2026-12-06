@@ -9,46 +9,31 @@
     "relevance": 99,
     "hot": "rising",
     "breaking": false,
-    "stars": 81300,
+    "stars": 81494,
     "tags": [
       "llm",
       "inference"
     ],
-    "scraped_at": "2026-12-06T05:16:21.853895+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:11.413565+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/stablyai/orca",
-    "hash": "0a8884baa5f55aa6",
-    "title": "stablyai / orca",
-    "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "hash": "385c19a396dc45ae",
+    "title": "cheaper-inference / OmniRoute",
+    "summary": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,600+ models, w",
     "source": "github_trending",
-    "category": "model",
-    "relevance": 95,
+    "category": "tool",
+    "relevance": 89,
     "hot": "rising",
     "breaking": false,
-    "stars": 158605,
-    "tags": [],
-    "scraped_at": "2026-12-06T05:16:24.222754+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "hash": "8f4d2163b5e697a7",
-    "title": "ggml-org / llama.cpp",
-    "summary": "LLM inference in C/C++",
-    "source": "github_trending",
-    "category": "model",
-    "relevance": 100,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 137706,
+    "stars": 92542,
     "tags": [
-      "llm",
-      "inference"
+      "inference",
+      "code-generation"
     ],
-    "scraped_at": "2026-12-06T05:16:25.550170+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.005295+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/jundot/omlx",
@@ -60,13 +45,28 @@
     "relevance": 93,
     "hot": "rising",
     "breaking": false,
-    "stars": 24531,
+    "stars": 24639,
     "tags": [
       "llm",
       "inference"
     ],
-    "scraped_at": "2026-12-06T05:16:21.853366+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:11.412526+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/satnaing/shadcn-admin",
+    "hash": "028b3645343b3175",
+    "title": "satnaing / shadcn-admin",
+    "summary": "Admin Dashboard UI built with Shadcn and Vite.",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 85,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 17149,
+    "tags": [],
+    "scraped_at": "2026-12-06T15:00:14.006529+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/Niko1221/Strata",
@@ -78,112 +78,131 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 52206,
+    "stars": 52973,
     "tags": [
       "inference",
       "reasoning"
     ],
-    "scraped_at": "2026-12-06T05:16:25.549827+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:15.021510+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/Alishahryar1/free-claude-code",
-    "hash": "9d67ce648f6a8919",
-    "title": "Alishahryar1 / free-claude-code",
-    "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from ",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "hash": "b823134c94ac4798",
+    "title": "PurpleDoubleD / locally-uncensored",
+    "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open s",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 5011,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:14.006093+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+    "hash": "5611639b29cb7693",
+    "title": "ashishpatel26 / 500-AI-Agents-Projects",
+    "summary": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practic",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 77440,
+    "stars": 41097,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:11.414622+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/jackwener/OpenCLI",
+    "hash": "3113b966f9473d7b",
+    "title": "jackwener / OpenCLI",
+    "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 31851,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:12.492729+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/openclaw/openclaw",
+    "hash": "0b5c4741d1c147be",
+    "title": "openclaw / openclaw",
+    "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 395733,
     "tags": [],
-    "scraped_at": "2026-12-06T05:16:21.854249+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.004940+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "hash": "845dff761b2978ce",
-    "title": "nextlevelbuilder / ui-ux-pro-max-skill",
-    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "hash": "e8d7d46b4f38f173",
+    "title": "CodebuffAI / freebuff",
+    "summary": "The free coding agent",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 159531,
-    "tags": [],
-    "scraped_at": "2026-12-06T05:16:21.858082+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/affaan-m/ECC",
-    "hash": "edb3a626875732de",
-    "title": "affaan-m / ECC",
-    "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development f",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 317230,
-    "tags": [
-      "agents",
-      "security"
-    ],
-    "scraped_at": "2026-12-06T05:16:22.982731+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/Infisical/infisical",
-    "hash": "5ee6f9a3bff2abff",
-    "title": "Infisical / infisical",
-    "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 32082,
+    "stars": 14508,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-06T05:16:24.219672+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.005637+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/mattpocock/skills",
-    "hash": "637c99109af31ed2",
-    "title": "mattpocock / skills",
-    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+    "url": "https://github.com/krillinai/OpenCreator",
+    "hash": "3c0bf23284500257",
+    "title": "krillinai / OpenCreator",
+    "summary": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 340632,
+    "stars": 14880,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-06T05:16:25.549207+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.007227+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "hash": "f9df08c201fdc4c7",
-    "title": "VoltAgent / awesome-design-md",
-    "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agen",
+    "url": "https://github.com/dataease/SQLBot",
+    "hash": "0e21734e782ee9dd",
+    "title": "dataease / SQLBot",
+    "summary": "\ud83d\udd25 \u57fa\u4e8e\u5927\u6a21\u578b\u548c RAG \u7684\u667a\u80fd\u95ee\u6570\u7cfb\u7edf\uff0c\u5bf9\u8bdd\u5f0f\u6570\u636e\u5206\u6790\u795e\u5668\u3002Text-to-SQL Generation via LLMs using RAG.",
     "source": "github_trending",
     "category": "repo",
-    "relevance": 80,
+    "relevance": 83,
     "hot": "rising",
     "breaking": false,
-    "stars": 135042,
+    "stars": 7288,
     "tags": [
-      "agents"
+      "rag",
+      "llm"
     ],
-    "scraped_at": "2026-12-06T05:16:25.551072+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:12.493814+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
@@ -195,13 +214,165 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 61061,
+    "stars": 61214,
     "tags": [
       "agents",
       "mcp"
     ],
-    "scraped_at": "2026-12-06T05:16:24.220354+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.003823+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/ml-explore/mlx-lm",
+    "hash": "38dfe4b77abf5a7f",
+    "title": "ml-explore / mlx-lm",
+    "summary": "Run LLMs with MLX",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 79,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 7861,
+    "tags": [
+      "llm"
+    ],
+    "scraped_at": "2026-12-06T15:00:11.416619+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "hash": "9d67ce648f6a8919",
+    "title": "Alishahryar1 / free-claude-code",
+    "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 77682,
+    "tags": [],
+    "scraped_at": "2026-12-06T15:00:11.414981+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "hash": "845dff761b2978ce",
+    "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+    "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 159737,
+    "tags": [],
+    "scraped_at": "2026-12-06T15:00:11.415663+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/Infisical/infisical",
+    "hash": "5ee6f9a3bff2abff",
+    "title": "Infisical / infisical",
+    "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 32354,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:14.003454+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/RinDig/icm-architect",
+    "hash": "16afb8cfe07ef24b",
+    "title": "RinDig / icm-architect",
+    "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 6800,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:11.413116+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "hash": "3aa32745f514d339",
+    "title": "BitterSecurity / Decepticon",
+    "summary": "Autonomous Hacking Agent for Red Team",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 7529,
+    "tags": [
+      "agents",
+      "security"
+    ],
+    "scraped_at": "2026-12-06T15:00:11.413907+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/nickrunning/wechat-selkies",
+    "hash": "b19c7de3d052b22f",
+    "title": "nickrunning / wechat-selkies",
+    "summary": "\u57fa\u4e8eSelkies\u7684Linux\u7f51\u9875\u7248\u5fae\u4fe1/QQ\uff0c\u652f\u6301AI Agent Skills\u64cd\u4f5c\u5fae\u4fe1\uff0c\u652f\u6301\u672c\u5730\u4e2d\u6587\u8f93\u5165\u6cd5\uff0c\u652f\u6301AMD64\u548cARM64\u3002",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 4940,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:11.416969+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/mksglu/context-mode",
+    "hash": "cfe6b1639c3c3094",
+    "title": "mksglu / context-mode",
+    "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 85,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 34896,
+    "tags": [
+      "agents",
+      "code-generation",
+      "memory"
+    ],
+    "scraped_at": "2026-12-06T15:00:12.493472+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/WorldFlowAI/everything-claude-code",
+    "hash": "fdafcfb7d7e67acd",
+    "title": "WorldFlowAI / everything-claude-code",
+    "summary": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 7160,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-06T15:00:12.494628+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/TauricResearch/TradingAgents",
@@ -213,64 +384,12 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 125483,
+    "stars": 125564,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-06T05:16:24.221013+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/google-labs-code/stitch-skills",
-    "hash": "c87cd13d69aef691",
-    "title": "google-labs-code / stitch-skills",
-    "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 16775,
-    "tags": [
-      "agents",
-      "mcp"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.222401+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/meta/astryx",
-    "hash": "5e8027802f61d7f2",
-    "title": "meta / astryx",
-    "summary": "An open source design system that's fully customizable and agent ready",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 35088,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.224151+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/langfuse/langfuse",
-    "hash": "a5d406dab37933d6",
-    "title": "langfuse / langfuse",
-    "summary": "\ud83e\udea2 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on Ope",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 89,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 38257,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.223803+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.004475+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/figma/mcp-server-guide",
@@ -282,12 +401,12 @@
     "relevance": 84,
     "hot": "stable",
     "breaking": false,
-    "stars": 2429,
+    "stars": 2475,
     "tags": [
       "mcp"
     ],
-    "scraped_at": "2026-12-06T05:16:21.854673+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:11.414271+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://github.com/karpathy/autoresearch",
@@ -299,183 +418,27 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 101445,
+    "stars": 101489,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-06T05:16:21.855825+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:11.415329+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
-    "url": "https://github.com/ayghri/i-have-adhd",
-    "hash": "46f3c1d6124190bd",
-    "title": "ayghri / i-have-adhd",
-    "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+    "url": "https://github.com/Hao0321/Editkin",
+    "hash": "e0844dfe035ec2f9",
+    "title": "Hao0321 / Editkin",
+    "summary": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
     "source": "github_trending",
     "category": "repo",
-    "relevance": 80,
+    "relevance": 75,
     "hot": "rising",
     "breaking": false,
-    "stars": 64708,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:21.856704+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-    "hash": "588e9660461e9908",
-    "title": "Jakeschincariol / instagram-agent-skill",
-    "summary": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a capti",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 12254,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:21.857741+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/Vincentwei1021/video-shotcraft",
-    "hash": "3e09ebb04c002f64",
-    "title": "Vincentwei1021 / video-shotcraft",
-    "summary": "AI video skill for Claude Code & Codex \u2014 cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 mo",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 25170,
+    "stars": 1172,
     "tags": [],
-    "scraped_at": "2026-12-06T05:16:24.223094+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/mksglu/context-mode",
-    "hash": "cfe6b1639c3c3094",
-    "title": "mksglu / context-mode",
-    "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 85,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 34872,
-    "tags": [
-      "agents",
-      "code-generation",
-      "memory"
-    ],
-    "scraped_at": "2026-12-06T05:16:22.982118+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/AgriciDaniel/claude-obsidian",
-    "hash": "dc9094c987231bcf",
-    "title": "AgriciDaniel / claude-obsidian",
-    "summary": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into o",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 16980,
-    "tags": [
-      "llm"
-    ],
-    "scraped_at": "2026-12-06T05:16:21.857040+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/GTAI-1/flow-mcp",
-    "hash": "7fe807e1d8cf47e1",
-    "title": "GTAI-1 / flow-mcp",
-    "summary": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows \u2014 using your Google AI subscription cre",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 84,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 1034,
-    "tags": [
-      "mcp"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.221724+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/datawhalechina/hello-agents",
-    "hash": "ee7e0e584b2626a3",
-    "title": "datawhalechina / hello-agents",
-    "summary": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 88786,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:21.857386+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/nicobailon/visual-explainer",
-    "hash": "9d4f5c9b2707e439",
-    "title": "nicobailon / visual-explainer",
-    "summary": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and proj",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 11529,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:22.983167+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/trailhq/Trail-Code",
-    "hash": "4381e17c08a93bb3",
-    "title": "trailhq / Trail-Code",
-    "summary": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your tea",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 11651,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.222066+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/lightseekorg/tokenspeed",
-    "hash": "f48ba67ee5d25797",
-    "title": "lightseekorg / tokenspeed",
-    "summary": "TokenSpeed is a speed-of-light LLM inference engine.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 3031,
-    "tags": [
-      "llm",
-      "inference"
-    ],
-    "scraped_at": "2026-12-06T05:16:21.856258+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scraped_at": "2026-12-06T15:00:14.006865+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06015v1",
@@ -495,7 +458,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-03T16:26:33+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05686v1",
@@ -514,7 +477,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T13:37:15+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05509v1",
@@ -532,7 +495,22 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T11:30:53+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://github.com/ethanplusai/sellbird",
+    "hash": "3ac18e87396163a7",
+    "title": "ethanplusai / sellbird",
+    "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 8687,
+    "tags": [],
+    "scraped_at": "2026-12-06T15:00:11.416120+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01132v1",
@@ -551,37 +529,7 @@
       "inference"
     ],
     "scraped_at": "2026-12-01T06:58:53+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/ethanplusai/sellbird",
-    "hash": "3ac18e87396163a7",
-    "title": "ethanplusai / sellbird",
-    "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies ",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 8594,
-    "tags": [],
-    "scraped_at": "2026-12-06T05:16:21.855452+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/Hao0321/Editkin",
-    "hash": "e0844dfe035ec2f9",
-    "title": "Hao0321 / Editkin",
-    "summary": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 1071,
-    "tags": [],
-    "scraped_at": "2026-12-06T05:16:24.223441+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.02668v1",
@@ -599,7 +547,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-01T19:41:04+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01515v1",
@@ -618,7 +566,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-01T10:51:05+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05414v1",
@@ -637,7 +585,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T10:18:10+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.02513v1",
@@ -657,7 +605,7 @@
       "security"
     ],
     "scraped_at": "2026-11-30T21:28:59+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03586v1",
@@ -676,26 +624,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-02T10:41:49+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.03246v1",
-    "hash": "d0de836a714f765f",
-    "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
-    "summary": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "rag",
-      "llm",
-      "multimodal"
-    ],
-    "scraped_at": "2026-12-02T06:25:53+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.36552v1",
@@ -715,7 +644,26 @@
       "security"
     ],
     "scraped_at": "2026-11-26T18:49:35+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.03246v1",
+    "hash": "d0de836a714f765f",
+    "title": "Calibrating Answer Preferences with Evidence-Aware Rewardsin Video Retrieval-Augmented Generation",
+    "summary": "Video retrieval-augmented generation (Video-RAG) enables multimodal large language models to answer questions about long",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 87,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "rag",
+      "llm",
+      "multimodal"
+    ],
+    "scraped_at": "2026-12-02T06:25:53+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.02851v1",
@@ -734,7 +682,7 @@
       "multimodal"
     ],
     "scraped_at": "2026-12-01T22:23:37+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01979v1",
@@ -752,7 +700,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-01T15:01:49+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05939v1",
@@ -772,7 +720,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T15:42:09+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05877v1",
@@ -791,7 +739,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-03T15:10:17+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05769v1",
@@ -809,7 +757,7 @@
       "inference"
     ],
     "scraped_at": "2026-12-03T14:14:35+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05702v1",
@@ -828,7 +776,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T13:45:26+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01288v1",
@@ -846,7 +794,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-01T08:49:35+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00963v1",
@@ -867,7 +815,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-01T04:52:42+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04826v1",
@@ -885,7 +833,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-03T02:04:51+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04768v1",
@@ -903,7 +851,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T00:36:36+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03623v1",
@@ -920,7 +868,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-02T11:09:41+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03557v1",
@@ -938,7 +886,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-02T10:11:34+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.29853v1",
@@ -956,7 +904,7 @@
       "prompt-engineering"
     ],
     "scraped_at": "2026-11-23T00:23:04+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.35948v1",
@@ -974,7 +922,7 @@
       "mcp"
     ],
     "scraped_at": "2026-11-26T11:38:29+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01982v1",
@@ -991,7 +939,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-01T15:03:45+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06106v1",
@@ -1009,7 +957,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T17:23:41+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06023v1",
@@ -1027,7 +975,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T16:33:05+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06014v1",
@@ -1045,7 +993,7 @@
       "security"
     ],
     "scraped_at": "2026-12-03T16:26:04+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05774v1",
@@ -1062,7 +1010,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-03T14:17:01+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05659v1",
@@ -1080,7 +1028,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T13:16:42+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05633v1",
@@ -1097,7 +1045,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-03T13:01:39+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05593v1",
@@ -1115,7 +1063,7 @@
       "security"
     ],
     "scraped_at": "2026-12-03T12:39:43+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01200v1",
@@ -1133,7 +1081,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-01T07:43:49+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05132v1",
@@ -1152,7 +1100,7 @@
       "embeddings"
     ],
     "scraped_at": "2026-12-03T07:15:18+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05083v1",
@@ -1170,7 +1118,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T06:35:56+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05074v1",
@@ -1188,7 +1136,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T06:22:57+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.41880v1",
@@ -1205,7 +1153,7 @@
       "mcp"
     ],
     "scraped_at": "2026-11-30T18:51:09+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04590v1",
@@ -1222,7 +1170,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-02T20:12:46+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03958v1",
@@ -1239,7 +1187,63 @@
       "rag"
     ],
     "scraped_at": "2026-12-02T14:56:14+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.30894v1",
+    "hash": "31224c7765dd2ba9",
+    "title": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
+    "summary": "Coding agents (CAs) powered by Large Language Models (LLMs) are increasingly integrated into software engineering (SE) w",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "reasoning"
+    ],
+    "scraped_at": "2026-11-23T15:57:22+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.39113v1",
+    "hash": "042b0162682fe242",
+    "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
+    "summary": "Model Context Protocol (MCP) servers connect language models to external tools and services. Prior work has characterize",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "mcp",
+      "evaluation"
+    ],
+    "scraped_at": "2026-11-28T21:33:28+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.33926v1",
+    "hash": "7a12e53f311983d2",
+    "title": "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol",
+    "summary": "This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "mcp"
+    ],
+    "scraped_at": "2026-11-25T07:46:35+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03209v1",
@@ -1259,7 +1263,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-02T05:45:31+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03154v1",
@@ -1277,63 +1281,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-02T04:55:59+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.30894v1",
-    "hash": "31224c7765dd2ba9",
-    "title": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
-    "summary": "Coding agents (CAs) powered by Large Language Models (LLMs) are increasingly integrated into software engineering (SE) w",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "reasoning"
-    ],
-    "scraped_at": "2026-11-23T15:57:22+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.39113v1",
-    "hash": "042b0162682fe242",
-    "title": "Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent Evaluation",
-    "summary": "Model Context Protocol (MCP) servers connect language models to external tools and services. Prior work has characterize",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "mcp",
-      "evaluation"
-    ],
-    "scraped_at": "2026-11-28T21:33:28+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2611.33926v1",
-    "hash": "7a12e53f311983d2",
-    "title": "Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol",
-    "summary": "This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete ",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "mcp"
-    ],
-    "scraped_at": "2026-11-25T07:46:35+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/qwen4",
@@ -1348,7 +1296,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-04T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06202v1",
@@ -1366,7 +1314,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T18:17:56+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06172v1",
@@ -1383,7 +1331,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-03T18:00:42+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06139v1",
@@ -1400,7 +1348,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-03T17:38:49+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.01797v1",
@@ -1419,24 +1367,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-01T13:35:30+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://github.com/flyhero/antumi",
-    "hash": "2f609a4f9372bf38",
-    "title": "flyhero / antumi",
-    "summary": "\u591aAgent\u5de5\u4f5c\u53f0\uff0c\u989d\u5ea6\u770b\u5f97\u89c1\u3001\u7528\u5b8c\u4e0d\u65ad\u6863\u3001\u591a\u4e2aAgent\u76f8\u4e92\u534f\u4f5c\uff0c\u591a\u4efb\u52a1\u5e76\u884c\u5f00\u53d1\u3002| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quot",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 70,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 948,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-06T05:16:24.221365+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
@@ -1451,7 +1382,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-03T12:00:09+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04778v1",
@@ -1469,7 +1400,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T01:01:40+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04613v1",
@@ -1486,7 +1417,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-02T20:43:31+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.00105v1",
@@ -1504,7 +1435,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-30T17:15:03+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04126v1",
@@ -1521,7 +1452,7 @@
       "fine-tuning"
     ],
     "scraped_at": "2026-12-02T16:35:06+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.03969v1",
@@ -1538,7 +1469,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-02T15:04:06+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -1556,7 +1487,7 @@
       "multimodal"
     ],
     "scraped_at": "2026-11-30T12:00:18+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
@@ -1573,7 +1504,7 @@
       "inference"
     ],
     "scraped_at": "2026-12-02T10:46:44+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://mistral.ai/news/content-authenticity/",
@@ -1588,25 +1519,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T10:43:32+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
-  },
-  {
-    "url": "https://mistral.ai/news/glm-5-4/",
-    "hash": "ed390ab3aafc0bd9",
-    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-    "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-    "source": "rss_blog",
-    "category": "model",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "reasoning",
-      "memory"
-    ],
-    "scraped_at": "2026-12-02T05:19:19+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.34183v1",
@@ -1624,7 +1537,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-25T11:11:31+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.36609v1",
@@ -1641,7 +1554,25 @@
       "mcp"
     ],
     "scraped_at": "2026-11-26T19:54:21+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
+  },
+  {
+    "url": "https://mistral.ai/news/glm-5-4/",
+    "hash": "ed390ab3aafc0bd9",
+    "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+    "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+    "source": "rss_blog",
+    "category": "model",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "reasoning",
+      "memory"
+    ],
+    "scraped_at": "2026-12-02T05:19:19+00:00",
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.40014v1",
@@ -1658,7 +1589,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-29T19:43:50+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.37660v1",
@@ -1675,7 +1606,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-27T15:59:35+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.32241v1",
@@ -1694,7 +1625,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-24T09:19:03+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2611.28665v1",
@@ -1712,7 +1643,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-11-21T08:45:39+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/momentic",
@@ -1729,7 +1660,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-02T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/intuit",
@@ -1744,7 +1675,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-03T14:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/netomi-2026",
@@ -1761,7 +1692,7 @@
       "agents"
     ],
     "scraped_at": "2026-11-30T08:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://offlaneai.com/",
@@ -1773,10 +1704,10 @@
     "relevance": 60,
     "hot": "stable",
     "breaking": false,
-    "stars": 36,
+    "stars": 38,
     "tags": [],
     "scraped_at": "2026-12-04T20:58:12+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -1791,7 +1722,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T01:05:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -1806,7 +1737,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-05T09:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -1821,7 +1752,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-04T16:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -1836,7 +1767,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-04T15:30:06+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
@@ -1853,7 +1784,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-01T12:00:23+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -1868,7 +1799,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-04T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/allenai/molmo3",
@@ -1885,7 +1816,7 @@
       "multimodal"
     ],
     "scraped_at": "2026-12-03T15:55:32+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/how-we-measure-alignment",
@@ -1902,7 +1833,7 @@
       "security"
     ],
     "scraped_at": "2026-12-03T12:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/pillsbury",
@@ -1919,7 +1850,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-03T08:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -1934,7 +1865,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-03T05:01:31+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -1949,7 +1880,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-11-30T22:15:02+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -1966,7 +1897,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-02T20:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/leave-a-nest",
@@ -1981,7 +1912,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T20:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -1996,7 +1927,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T15:06:47+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
@@ -2011,7 +1942,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T08:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/godaddy",
@@ -2028,7 +1959,7 @@
       "security"
     ],
     "scraped_at": "2026-12-02T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -2043,7 +1974,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-02T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/voice-code-bench",
@@ -2060,7 +1991,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-02T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -2075,7 +2006,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-01T16:30:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -2090,7 +2021,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-01T15:50:26+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -2107,7 +2038,7 @@
       "multimodal"
     ],
     "scraped_at": "2026-11-30T15:10:01+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -2122,7 +2053,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-11-30T13:56:10+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -2137,7 +2068,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-11-30T11:16:32+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
@@ -2152,7 +2083,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-11-30T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
@@ -2167,6 +2098,6 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-11-30T00:00:00+00:00",
-    "scored_at": "2026-12-06T05:16:25.653581+00:00"
+    "scored_at": "2026-12-06T15:00:57.316995+00:00"
   }
 ]
