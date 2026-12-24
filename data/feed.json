@@ -1,35 +1,332 @@
 [
   {
-    "url": "https://github.com/stablyai/orca",
-    "hash": "0a8884baa5f55aa6",
-    "title": "stablyai / orca",
-    "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,",
+    "url": "https://github.com/langchain-ai/deepagents",
+    "hash": "191947403d65ccc3",
+    "title": "langchain-ai / deepagents",
+    "summary": "The batteries-included agent harness.",
     "source": "github_trending",
-    "category": "model",
-    "relevance": 95,
+    "category": "framework",
+    "relevance": 90,
     "hot": "rising",
     "breaking": false,
-    "stars": 207658,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:39.513440+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "stars": 32209,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.586338+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/deepseek-ai/3FS",
-    "hash": "3ae556345626a1af",
-    "title": "deepseek-ai / 3FS",
-    "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "url": "https://github.com/tt-a1i/archify",
+    "hash": "26de699d3e5c651e",
+    "title": "tt-a1i / archify",
+    "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosi",
     "source": "github_trending",
-    "category": "model",
-    "relevance": 99,
+    "category": "framework",
+    "relevance": 90,
     "hot": "rising",
     "breaking": false,
-    "stars": 12528,
+    "stars": 113741,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:28.177377+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/mlflow/mlflow",
+    "hash": "569f39c39ba7dbe7",
+    "title": "mlflow / mlflow",
+    "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, eva",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 88,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 29638,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.580166+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/vllm-project/vllm",
+    "hash": "e8ba7172314e48e9",
+    "title": "vllm-project / vllm",
+    "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 88,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 99454,
+    "tags": [
+      "llm",
+      "inference"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.580857+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/huggingface/transformers",
+    "hash": "53d940334a2a5afd",
+    "title": "huggingface / transformers",
+    "summary": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and ",
+    "source": "github_trending",
+    "category": "paper",
+    "relevance": 88,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 170187,
+    "tags": [
+      "inference",
+      "evaluation",
+      "multimodal"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.582276+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/streamlit/streamlit",
+    "hash": "9874efc4c925cc50",
+    "title": "streamlit / streamlit",
+    "summary": "Streamlit \u2014 The agent-native framework for data apps and dashboards.",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 85,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 46944,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.582614+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/airbnb/javascript",
+    "hash": "f2f386d0ff904ee7",
+    "title": "airbnb / javascript",
+    "summary": "JavaScript Style Guide",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 85,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 148027,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:28.177858+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/deepspeedai/DeepSpeed",
+    "hash": "4d243cef998a0bb0",
+    "title": "deepspeedai / DeepSpeed",
+    "summary": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and eff",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 43502,
     "tags": [
       "inference"
     ],
-    "scraped_at": "2026-12-23T22:28:40.918912+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:26.584002+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/appwrite/appwrite",
+    "hash": "6968183a54d90120",
+    "title": "appwrite / appwrite",
+    "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WA",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 59263,
+    "tags": [
+      "agents",
+      "rag"
+    ],
+    "scraped_at": "2026-12-24T04:30:29.800292+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/Lightning-AI/pytorch-lightning",
+    "hash": "dd11a4f10dd18591",
+    "title": "Lightning-AI / pytorch-lightning",
+    "summary": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 31563,
+    "tags": [
+      "fine-tuning"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.583650+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/apache/airflow",
+    "hash": "88c3606113f4102a",
+    "title": "apache / airflow",
+    "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 48058,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:26.584820+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/hugohe3/ppt-master",
+    "hash": "5ce899049fafd6b3",
+    "title": "hugohe3 / ppt-master",
+    "summary": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-bac",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 86574,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:26.586673+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "hash": "8bf41c2345f4ad80",
+    "title": "coreyhaines31 / marketingskills",
+    "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 68157,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:28.176747+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/DuarteSantos8/openGym",
+    "hash": "0ae590dc87ab9822",
+    "title": "DuarteSantos8 / openGym",
+    "summary": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines,",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 27533,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:28.178418+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/n8n-io/n8n",
+    "hash": "c37165a31cd3fc39",
+    "title": "n8n-io / n8n",
+    "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 215205,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:29.799546+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/nrwl/nx",
+    "hash": "b63fc8c3c15667cf",
+    "title": "nrwl / nx",
+    "summary": "The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 29531,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:29.801065+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/nocodb/nocodb",
+    "hash": "8956cff2ccaa8ffc",
+    "title": "nocodb / nocodb",
+    "summary": "\ud83d\udd25 \ud83d\udd25 \ud83d\udd25 A Free & Self-hostable Airtable Alternative",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 65811,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:29.801556+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/onlook-dev/onlook",
+    "hash": "53c9cfc459730775",
+    "title": "onlook-dev / onlook",
+    "summary": "The Developer Tool for Designers \u2022 An Open-Source AI-First Design tool \u2022 Visually build, style, and edit your code with ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 28585,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:29.802771+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/tailwindlabs/tailwindcss",
+    "hash": "b2ebd97d3c8fae54",
+    "title": "tailwindlabs / tailwindcss",
+    "summary": "A utility-first CSS framework for rapid UI development.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 99169,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:29.804028+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase",
+    "hash": "2b5226bf08105545",
+    "title": "supabase / supabase",
+    "summary": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI ap",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 116261,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:29.804466+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/sickn33/agentic-awesome-skills",
@@ -41,64 +338,33 @@
     "relevance": 93,
     "hot": "rising",
     "breaking": false,
-    "stars": 54673,
+    "stars": 54738,
     "tags": [
       "agents",
       "mcp"
     ],
-    "scraped_at": "2026-12-23T22:28:36.960518+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:26.583190+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/NVIDIA/NOCA",
-    "hash": "a8aa454524811729",
-    "title": "NVIDIA / NOCA",
-    "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated",
+    "url": "https://github.com/beenuar/AiSOC",
+    "hash": "e510ab3edae18040",
+    "title": "beenuar / AiSOC",
+    "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable ",
     "source": "github_trending",
     "category": "repo",
-    "relevance": 80,
+    "relevance": 83,
     "hot": "rising",
     "breaking": false,
-    "stars": 11057,
+    "stars": 9481,
     "tags": [
-      "agents"
+      "agents",
+      "mcp",
+      "llm",
+      "security"
     ],
-    "scraped_at": "2026-12-23T22:28:36.959587+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/NVIDIA/garak",
-    "hash": "de044838cf947b19",
-    "title": "NVIDIA / garak",
-    "summary": "the LLM vulnerability scanner",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 12900,
-    "tags": [
-      "llm"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.960974+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/mvanhorn/last30days-skill",
-    "hash": "b88590c43555a909",
-    "title": "mvanhorn / last30days-skill",
-    "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 87088,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.962983+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:26.584335+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/earendil-works/pi",
@@ -110,13 +376,13 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 128939,
+    "stars": 129049,
     "tags": [
       "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-23T22:28:39.509864+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:29.799937+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/alibaba/open-code-review",
@@ -128,64 +394,13 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 60327,
+    "stars": 60468,
     "tags": [
       "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-23T22:28:40.919389+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "hash": "8703b76429c37137",
-    "title": "ZhuLinsen / daily_stock_analysis",
-    "summary": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source marke",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 89,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 78638,
-    "tags": [
-      "llm"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.962025+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/google/skills",
-    "hash": "ad904a51b1769854",
-    "title": "google / skills",
-    "summary": "Agent Skills for Google products and technologies",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 27140,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.960218+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "hash": "1b56cc9447a6475c",
-    "title": "HKUDS / Vibe-Trading",
-    "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 43113,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.960750+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:31.459686+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -197,10 +412,61 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 168446,
+    "stars": 168759,
     "tags": [],
-    "scraped_at": "2026-12-23T22:28:36.961304+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:26.581215+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/NVIDIA/NOCA",
+    "hash": "a8aa454524811729",
+    "title": "NVIDIA / NOCA",
+    "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 11349,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.581922+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/vercel-labs/zerolang",
+    "hash": "0c1d3a285fdf442f",
+    "title": "vercel-labs / zerolang",
+    "summary": "The toolchain for agent-written machine code",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 6024,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:29.802410+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/google/skills",
+    "hash": "ad904a51b1769854",
+    "title": "google / skills",
+    "summary": "Agent Skills for Google products and technologies",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 27173,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-24T04:30:26.585156+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/affaan-m/ECC",
@@ -212,210 +478,13 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 327458,
+    "stars": 327547,
     "tags": [
       "agents",
       "security"
     ],
-    "scraped_at": "2026-12-23T22:28:38.088931+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "hash": "a6956d85716c0f69",
-    "title": "Leonxlnx / cinetic",
-    "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 11541,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.510225+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/twobirdsfly/Hentai-Park",
-    "hash": "189022a96c1fc574",
-    "title": "twobirdsfly / Hentai-Park",
-    "summary": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, a",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 24880,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:39.510439+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/MengTo/Skills",
-    "hash": "1efa03e8f85a6a4f",
-    "title": "MengTo / Skills",
-    "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach ",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 13646,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:40.919660+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/fastrepl/anarlog",
-    "hash": "affe04fa3a4717f7",
-    "title": "fastrepl / anarlog",
-    "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 13786,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:40.920299+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/NVIDIA/TensorRT-LLM",
-    "hash": "754595d3bef49bf4",
-    "title": "NVIDIA / TensorRT-LLM",
-    "summary": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-",
-    "source": "github_trending",
-    "category": "paper",
-    "relevance": 92,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 15351,
-    "tags": [
-      "llm",
-      "inference",
-      "evaluation"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.962264+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "hash": "7c297d14c8b362d9",
-    "title": "kalil0321 / reverse-api-engineer",
-    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 8490,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:36.959986+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/pascalorg/editor",
-    "hash": "e1ae8aa0ded84424",
-    "title": "pascalorg / editor",
-    "summary": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 26799,
-    "tags": [
-      "agents",
-      "mcp"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.511854+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/anthropics/claude-code",
-    "hash": "13d96f6971fff698",
-    "title": "anthropics / claude-code",
-    "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster ",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 160246,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.512245+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/openhackai/OpenHack",
-    "hash": "da41274a349292f1",
-    "title": "openhackai / OpenHack",
-    "summary": "The #1 Open Source Pentest Harness",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 79,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 5731,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:39.509610+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/MDX-Tom/gpt-instruct",
-    "hash": "38eade0d11351882",
-    "title": "MDX-Tom / gpt-instruct",
-    "summary": "A Codex jailbreak prompt and test pack for gpt. \u9488\u5bf9 gpt \u7cfb\u5217\u7684 Codex \u7834\u7532\u63d0\u793a\u8bcd\u4e0e\u6d4b\u8bd5\u5305\u3002",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 13127,
-    "tags": [
-      "security"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.963213+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/usestrix/strix",
-    "hash": "c7c9684abfb72529",
-    "title": "usestrix / strix",
-    "summary": "Open-source AI penetration testing tool to find and fix your app\u2019s vulnerabilities.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 81902,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:36.963437+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-    "hash": "c8f3d928a400ca53",
-    "title": "K-Dense-AI / scientific-agent-skills",
-    "summary": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. ",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 61517,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:36.963672+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:28.175292+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/wheresryan22/anatomy",
@@ -427,29 +496,12 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 32863,
+    "stars": 32907,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-23T22:28:38.089833+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/citrolabs/ego-lite",
-    "hash": "dbbcb182b33b2dd8",
-    "title": "citrolabs / ego-lite",
-    "summary": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 29496,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:38.090411+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:28.175781+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/vercel-labs/skills",
@@ -461,113 +513,12 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 44833,
+    "stars": 44861,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-23T22:28:39.511196+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/l0ng-ai/openidea",
-    "hash": "80ab8ecc8f188894",
-    "title": "l0ng-ai / openidea",
-    "summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA\u2013style keymap, tool windows and search-everywhere in a fast native app: ",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 16718,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:39.511449+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/THU-MAIC/OpenMAIC",
-    "hash": "ceaf2f7365569375",
-    "title": "THU-MAIC / OpenMAIC",
-    "summary": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 48925,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.512050+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/ag-ui-protocol/ag-ui",
-    "hash": "10a12acb9645adcc",
-    "title": "ag-ui-protocol / ag-ui",
-    "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 23856,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.512594+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/colbymchenry/codegraph",
-    "hash": "5ae8aede20b52732",
-    "title": "colbymchenry / codegraph",
-    "summary": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGrav",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 80970,
-    "tags": [
-      "agents",
-      "code-generation"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.513055+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/can1357/oh-my-pi",
-    "hash": "de6bf05613f3ae04",
-    "title": "can1357 / oh-my-pi",
-    "summary": "\u2325 Coding agent with the IDE wired in. Built by Stencil Labs.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 41872,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.513249+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/1jehuang/jcode",
-    "hash": "2a7f0fddd2dac162",
-    "title": "1jehuang / jcode",
-    "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 23951,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:40.919931+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:29.803232+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.37492v1",
@@ -586,56 +537,57 @@
       "llm"
     ],
     "scraped_at": "2026-12-22T17:08:36+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/sansan0/TrendRadar",
-    "hash": "ae19178305e34908",
-    "title": "sansan0 / TrendRadar",
-    "summary": "\u2b50AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.\ud83c\udfaf \u544a\u522b\u4fe1\u606f\u8fc7\u8f7d\uff0c",
-    "source": "github_trending",
-    "category": "news",
-    "relevance": 79,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 64719,
-    "tags": [
-      "mcp"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.511661+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/openai/codex-plugin-cc",
-    "hash": "0c13739dbedc7f32",
-    "title": "openai / codex-plugin-cc",
-    "summary": "Use Codex from Claude Code to review code or delegate tasks.",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 85,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 36141,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:38.089569+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/Jakubantalik/transitions.dev",
-    "hash": "9131e176ab1cff90",
-    "title": "Jakubantalik / transitions.dev",
-    "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "hash": "7c297d14c8b362d9",
+    "title": "kalil0321 / reverse-api-engineer",
+    "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 75,
     "hot": "rising",
     "breaking": false,
-    "stars": 7886,
+    "stars": 8834,
+    "tags": [],
+    "scraped_at": "2026-12-24T04:30:26.581564+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://github.com/anthropics/claude-code",
+    "hash": "13d96f6971fff698",
+    "title": "anthropics / claude-code",
+    "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster ",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 160266,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-23T22:28:40.920549+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:29.803680+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38522v1",
+    "hash": "4780180f9d04b142",
+    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+    "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applicatio",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 91,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "mcp",
+      "llm"
+    ],
+    "scraped_at": "2026-12-23T08:00:34+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.36500v1",
@@ -653,103 +605,69 @@
       "llm"
     ],
     "scraped_at": "2026-12-22T08:00:09+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/chatfire-AI/huobao-drama",
-    "hash": "68b410632f450009",
-    "title": "chatfire-AI / huobao-drama",
-    "summary": "\ud83c\udfac \u706b\u5b9d\u77ed\u5267 - \u57fa\u4e8eAI\u7684\u4e00\u7ad9\u5f0f\u77ed\u5267\u751f\u6210\u5e73\u53f0 \u300a\u4e00\u53e5\u8bdd\u751f\u6210\u5b8c\u6574\u77ed\u5267\uff0c\u4ece\u5267\u672c\u5230\u6210\u7247\u5168\u81ea\u52a8\u5316\u300b Huobao Drama - An AI-Powered End-to-End Short Drama Generator \"One Senten",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 18625,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:39.511001+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.33889v1",
-    "hash": "621773dfb0d3f544",
-    "title": "Do RAG pipelines benefit from query-biased snippets?",
-    "summary": "Retrieval-augmented generation (RAG) inherits design choices shaped by decades of research into how humans search and co",
+    "url": "https://arxiv.org/abs/2612.39410v1",
+    "hash": "501108adbb2acb00",
+    "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+    "summary": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inferen",
     "source": "arxiv",
     "category": "paper",
-    "relevance": 91,
+    "relevance": 87,
     "hot": "stable",
     "breaking": false,
     "stars": null,
     "tags": [
       "rag",
+      "inference",
+      "memory"
+    ],
+    "scraped_at": "2026-12-23T16:04:14+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.39079v1",
+    "hash": "aa949ca1a9957bf7",
+    "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+    "summary": "Multimodal multilingual Retrieval-Augmented Generation (MMRAG) seeks to retrieve relevant information across diverse mod",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 87,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "rag",
+      "multimodal"
+    ],
+    "scraped_at": "2026-12-23T13:21:44+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38804v1",
+    "hash": "8b3707f3d0c4c38c",
+    "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+    "summary": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. T",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 87,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-21T02:59:26+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T10:42:58+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.37607v1",
-    "hash": "e3acff79fa789bf7",
-    "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-    "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share ",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "inference"
-    ],
-    "scraped_at": "2026-12-22T18:01:23+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37225v1",
-    "hash": "1d114c4a141b62ea",
-    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
-    "summary": "Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, s",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "robotics"
-    ],
-    "scraped_at": "2026-12-22T14:58:20+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37194v1",
-    "hash": "9f337754e09d89f2",
-    "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
-    "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference l",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "inference"
-    ],
-    "scraped_at": "2026-12-22T14:41:12+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.35915v1",
-    "hash": "69e1f5ef9a14d1eb",
-    "title": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
-    "summary": "The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient managem",
+    "url": "https://arxiv.org/abs/2612.37936v1",
+    "hash": "225033ff95b7a836",
+    "title": "Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation",
+    "summary": "This work evaluates the Mapper algorithm from Topological Data Analysis (TDA) as a text segmentation strategy for Retrie",
     "source": "arxiv",
     "category": "paper",
     "relevance": 87,
@@ -758,66 +676,10 @@
     "stars": null,
     "tags": [
       "rag",
-      "llm"
+      "embeddings"
     ],
-    "scraped_at": "2026-12-21T21:59:37+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.35317v1",
-    "hash": "3851f8552bc1cc6f",
-    "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
-    "summary": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "rag",
-      "llm",
-      "fine-tuning"
-    ],
-    "scraped_at": "2026-12-21T17:41:56+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.34833v1",
-    "hash": "5417186696061481",
-    "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
-    "summary": "Retrieval-Augmented Generation (RAG) grounds Large Language Models in external documents, and RAG evaluation accordingly",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "rag",
-      "llm"
-    ],
-    "scraped_at": "2026-12-21T14:01:47+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.34804v1",
-    "hash": "52f2f8e42c5e968c",
-    "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
-    "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, y",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "rag",
-      "inference"
-    ],
-    "scraped_at": "2026-12-21T13:47:39+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-22T21:14:36+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://github.com/sirkirby/unifi-mcp",
@@ -829,53 +691,37 @@
     "relevance": 79,
     "hot": "stable",
     "breaking": false,
-    "stars": 1482,
+    "stars": 1490,
     "tags": [
       "mcp"
     ],
-    "scraped_at": "2026-12-23T22:28:36.961733+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-24T04:30:26.585709+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/HiveForensics-AI/knolo-core",
-    "hash": "b56bf87c5df2edf9",
-    "title": "HiveForensics-AI / knolo-core",
-    "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowled",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 79,
+    "url": "https://arxiv.org/abs/2612.39379v1",
+    "hash": "20d72ce273105937",
+    "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+    "summary": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and act",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
     "hot": "stable",
     "breaking": false,
-    "stars": 1376,
+    "stars": null,
     "tags": [
       "agents",
-      "mcp"
+      "llm",
+      "reasoning"
     ],
-    "scraped_at": "2026-12-23T22:28:38.089253+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T15:46:50+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/tianma-if/edgeever",
-    "hash": "3a71a63869538fbd",
-    "title": "tianma-if / edgeever",
-    "summary": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whitebo",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 4623,
-    "tags": [
-      "mcp"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.510732+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37647v1",
-    "hash": "688ceb521f666c66",
-    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-    "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit t",
+    "url": "https://arxiv.org/abs/2612.39241v1",
+    "hash": "fb60f185035ccf9e",
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making book",
     "source": "arxiv",
     "category": "paper",
     "relevance": 83,
@@ -886,14 +732,32 @@
       "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-22T18:20:12+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T14:50:35+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.37485v1",
-    "hash": "3c7315353432fa22",
-    "title": "Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams",
-    "summary": "Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents",
+    "url": "https://arxiv.org/abs/2612.38955v1",
+    "hash": "c445ac9d18eba660",
+    "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+    "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "rag",
+      "evaluation"
+    ],
+    "scraped_at": "2026-12-23T12:11:58+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38940v1",
+    "hash": "e6188e9a78216797",
+    "title": "PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+    "summary": "Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) ag",
     "source": "arxiv",
     "category": "paper",
     "relevance": 83,
@@ -902,10 +766,83 @@
     "stars": null,
     "tags": [
       "agents",
-      "llm"
+      "llm",
+      "inference"
     ],
-    "scraped_at": "2026-12-22T17:01:57+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T12:01:24+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38927v1",
+    "hash": "8daf61ad0320144c",
+    "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
+    "summary": "Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "inference"
+    ],
+    "scraped_at": "2026-12-23T11:53:49+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38516v1",
+    "hash": "5c64ade7d35ebca9",
+    "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+    "summary": "Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is sca",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "rag",
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-23T07:52:47+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38304v1",
+    "hash": "befaa4397c94d78b",
+    "title": "Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task",
+    "summary": "This paper provides an overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct) task, a new pilot task that ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "rag"
+    ],
+    "scraped_at": "2026-12-23T04:34:27+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.37853v1",
+    "hash": "00f6c47cc8c70a81",
+    "title": "Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions",
+    "summary": "Retrieval-augmented generation (RAG) is a natural approach for chatbots that answer questions about public regulations. ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "rag",
+      "multimodal"
+    ],
+    "scraped_at": "2026-12-22T19:41:45+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.37429v1",
@@ -922,7 +859,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-22T16:32:55+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.37218v1",
@@ -939,63 +876,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-22T14:54:35+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.36903v1",
-    "hash": "f2a2b5146607545d",
-    "title": "Beyond Initial Skills: Contrast-Guided Skill Evolution for Robust Learning in LLM Agents",
-    "summary": "Large language model (LLM) agents can learn continually by accumulating and updating external procedural skills while ke",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm"
-    ],
-    "scraped_at": "2026-12-22T12:19:40+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.36849v1",
-    "hash": "3bbbd2d028008306",
-    "title": "Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs",
-    "summary": "Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge upd",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "multimodal"
-    ],
-    "scraped_at": "2026-12-22T11:44:27+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.36803v1",
-    "hash": "bcf82a894178bae5",
-    "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
-    "summary": "Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks be",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 83,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm",
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-22T11:15:53+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.36676v1",
@@ -1012,7 +893,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-22T09:55:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.36535v1",
@@ -1029,7 +910,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-22T08:26:03+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.05686v1",
@@ -1048,82 +929,104 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T13:37:15+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.35420v1",
-    "hash": "03e1b22ee9edbd71",
-    "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
-    "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving ",
+    "url": "https://arxiv.org/abs/2612.39325v1",
+    "hash": "fe084b1b1a92917a",
+    "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+    "summary": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale ",
     "source": "arxiv",
     "category": "paper",
-    "relevance": 83,
+    "relevance": 79,
     "hot": "stable",
     "breaking": false,
     "stars": null,
     "tags": [
       "agents",
-      "rag",
-      "llm"
+      "fine-tuning"
     ],
-    "scraped_at": "2026-12-21T18:29:26+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T15:17:34+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://github.com/lcy362/agnes-video-generator",
-    "hash": "5ccff3efd4732feb",
-    "title": "lcy362 / agnes-video-generator",
-    "summary": "Free AI video generator \u2014 open-source & self-hosted. Text/image to 4\u201312s 720P clips and multi-shot stories with free TTS",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 1357,
-    "tags": [],
-    "scraped_at": "2026-12-23T22:28:36.962751+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.34231v1",
-    "hash": "405abbf3b21bc064",
-    "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
-    "summary": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspi",
+    "url": "https://arxiv.org/abs/2612.39236v1",
+    "hash": "a4663fe68706c950",
+    "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+    "summary": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for d",
     "source": "arxiv",
     "category": "paper",
-    "relevance": 83,
+    "relevance": 79,
     "hot": "stable",
     "breaking": false,
     "stars": null,
     "tags": [
-      "rag",
-      "evaluation"
+      "agents",
+      "fine-tuning"
     ],
-    "scraped_at": "2026-12-21T07:55:41+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T14:49:20+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.34002v1",
-    "hash": "a1cce814efbade0d",
-    "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-    "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledg",
+    "url": "https://arxiv.org/abs/2612.39217v1",
+    "hash": "f490b5ff1484707b",
+    "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+    "summary": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating ext",
     "source": "arxiv",
     "category": "paper",
-    "relevance": 83,
+    "relevance": 79,
     "hot": "stable",
     "breaking": false,
     "stars": null,
     "tags": [
       "rag"
     ],
-    "scraped_at": "2026-12-21T04:38:38+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T14:40:28+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.37618v1",
-    "hash": "598726ccf384945d",
-    "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-    "summary": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core ch",
+    "url": "https://arxiv.org/abs/2612.38990v1",
+    "hash": "46103a661c75f53f",
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "summary": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonom",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "evaluation",
+      "security"
+    ],
+    "scraped_at": "2026-12-23T12:29:43+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38895v1",
+    "hash": "d23c7bfd0b98ceb1",
+    "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+    "summary": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "security"
+    ],
+    "scraped_at": "2026-12-23T11:40:25+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38860v1",
+    "hash": "48cc02e9635eab39",
+    "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "summary": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses",
     "source": "arxiv",
     "category": "paper",
     "relevance": 79,
@@ -1134,32 +1037,14 @@
       "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-22T18:08:57+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T11:18:34+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.37600v1",
-    "hash": "031634683f432c82",
-    "title": "Inference Privacy Norms for Multi-Agent Coordination",
-    "summary": "Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Ex",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "inference"
-    ],
-    "scraped_at": "2026-12-22T17:58:14+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37536v1",
-    "hash": "3d5982e5b8f68849",
-    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-    "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history",
+    "url": "https://arxiv.org/abs/2612.38798v1",
+    "hash": "a3848fa616a0f213",
+    "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+    "summary": "LLM agents often read an entire tool output to make a single next- action decision, even when most of it is irrelevant. ",
     "source": "arxiv",
     "category": "paper",
     "relevance": 79,
@@ -1170,14 +1055,14 @@
       "agents",
       "llm"
     ],
-    "scraped_at": "2026-12-22T17:26:59+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T10:37:26+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://arxiv.org/abs/2612.37520v1",
-    "hash": "69fa756f5992688c",
-    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
-    "summary": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the qua",
+    "url": "https://arxiv.org/abs/2612.38729v1",
+    "hash": "07e7189209d37966",
+    "title": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding",
+    "summary": "Vision Language Models (VLMs) have achieved strong performance in video understanding, while streaming video question an",
     "source": "arxiv",
     "category": "paper",
     "relevance": 79,
@@ -1185,10 +1070,28 @@
     "breaking": false,
     "stars": null,
     "tags": [
-      "agents"
+      "rag"
     ],
-    "scraped_at": "2026-12-22T17:20:34+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T09:49:52+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38583v1",
+    "hash": "d9b1abb3d3b17a46",
+    "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+    "summary": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a wid",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "prompt-engineering",
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-23T08:36:53+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33110v1",
@@ -1206,25 +1109,7 @@
       "security"
     ],
     "scraped_at": "2026-12-20T10:36:49+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.36829v1",
-    "hash": "7ca85bc1f7a66fee",
-    "title": "Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning",
-    "summary": "Group-in-Group Policy Optimization (GiGPO) improves credit assignment in reinforcement learning for LLM agents by compar",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "llm"
-    ],
-    "scraped_at": "2026-12-22T11:30:26+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32906v1",
@@ -1243,7 +1128,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-20T05:57:44+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.29724v2",
@@ -1261,41 +1146,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-17T22:03:50+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/bohr109/cs329z-learning-notes",
-    "hash": "6e1f7f894ebe4b77",
-    "title": "bohr109 / cs329z-learning-notes",
-    "summary": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testi",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 864,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:38.090113+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://github.com/brijr/gui",
-    "hash": "6a50fa4a1e43abd3",
-    "title": "brijr / gui",
-    "summary": "Design real interfaces with your own AI agents",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 831,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-23T22:28:39.512851+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23474v1",
@@ -1314,7 +1165,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-15T00:04:37+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.22224v1",
@@ -1333,7 +1184,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-14T13:19:06+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.21382v2",
@@ -1352,7 +1203,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-14T02:52:52+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.18401v2",
@@ -1371,7 +1222,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-11T12:05:07+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.16868v1",
@@ -1390,7 +1241,7 @@
       "security"
     ],
     "scraped_at": "2026-12-10T14:52:02+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06553v1",
@@ -1409,44 +1260,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T21:31:48+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.03586v1",
-    "hash": "6e9b258c0bb470fc",
-    "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
-    "summary": "An LLM agent that follows instructions hidden in a tool result can misuse a tool it is authorized to call. Model Context",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "mcp",
-      "llm"
-    ],
-    "scraped_at": "2026-12-02T10:41:49+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.35738v1",
-    "hash": "158c9b138164229f",
-    "title": "Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks",
-    "summary": "A benchmark measures retrieval only if better retrieval changes its score. We test this for the five QA benchmarks used ",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "rag",
-      "evaluation"
-    ],
-    "scraped_at": "2026-12-21T19:46:47+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.34681v1",
@@ -1463,7 +1277,94 @@
       "llm"
     ],
     "scraped_at": "2026-12-21T12:42:52+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.39085v1",
+    "hash": "657e0109bdfb5bd3",
+    "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+    "summary": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-23T13:28:24+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.39053v1",
+    "hash": "38893db4437e074d",
+    "title": "Mean-Field Feedback Optimization for Large-Scale Stochastic Multi-Agent Systems",
+    "summary": "This paper introduces mean-field feedback optimization, a framework for concurrently optimizing and controlling the coll",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-23T13:08:43+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38979v1",
+    "hash": "5db8679016c4c42d",
+    "title": "From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+    "summary": "Large reasoning models (LRMs) emit long chain-of-thought (CoT) traces, yet it is unclear which structural properties sep",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-23T12:23:35+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38837v1",
+    "hash": "78c726acf22f2132",
+    "title": "Intelligent PQCD Copilot: An AI Agent for Exclusive Heavy-Hadron Calculations",
+    "summary": "We present Intelligent PQCD Copilot (IPQCD), an AI agent for perturbative QCD calculations of exclusive heavy-hadron pro",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "code-generation"
+    ],
+    "scraped_at": "2026-12-23T11:06:39+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38773v1",
+    "hash": "2e84412a17dd8089",
+    "title": "Symmetry Need Not Be Broken: Cyclic Precedence in Decentralized Multi-Agent Planning",
+    "summary": "Symmetric conflicts at unsignalized intersections are usually resolved by breaking the symmetry, through priorities, que",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-23T10:17:09+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33793v1",
@@ -1482,42 +1383,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-21T00:52:07+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37736v1",
-    "hash": "4c72112d6f64fdd5",
-    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-    "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination p",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "robotics"
-    ],
-    "scraped_at": "2026-12-22T18:58:03+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.37271v1",
-    "hash": "a2b9daeebdbdf7b0",
-    "title": "ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems",
-    "summary": "Multi-agent systems (MASs) rely on harnesses to dynamically assemble agent contexts by managing when and how information",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-22T15:18:43+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://mistral.ai/news/mistral-discovery/",
@@ -1532,57 +1398,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-22T12:00:42+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=51020354",
-    "hash": "0d031580265256b3",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desk",
-    "source": "hacker_news",
-    "category": "news",
-    "relevance": 60,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 508,
-    "tags": [],
-    "scraped_at": "2026-12-23T08:57:45+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.35873v1",
-    "hash": "4411b84cdd4c1ccf",
-    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
-    "summary": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unabl",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-21T21:27:06+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.32448v1",
-    "hash": "69fc3f4ef6e583c5",
-    "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
-    "summary": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordin",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "prompt-engineering",
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-19T17:49:26+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.28370v1",
@@ -1601,7 +1417,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-17T10:45:02+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04826v5",
@@ -1619,7 +1435,42 @@
       "mcp"
     ],
     "scraped_at": "2026-12-03T02:04:51+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.35873v1",
+    "hash": "4411b84cdd4c1ccf",
+    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "summary": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unabl",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-21T21:27:06+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.32448v1",
+    "hash": "69fc3f4ef6e583c5",
+    "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+    "summary": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordin",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "prompt-engineering",
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-19T17:49:26+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -1638,7 +1489,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-18T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.26327v1",
@@ -1655,7 +1506,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-16T10:40:56+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25397v1",
@@ -1673,7 +1524,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-15T19:37:56+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19621v1",
@@ -1691,7 +1542,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-12T04:05:49+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07061v2",
@@ -1708,7 +1559,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-04T08:23:56+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.04590v1",
@@ -1725,7 +1576,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-02T20:12:46+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32317v1",
@@ -1742,7 +1593,22 @@
       "security"
     ],
     "scraped_at": "2026-12-19T15:45:43+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "hash": "85bbee8419a9f73d",
+    "title": "Perplexity for Engineering",
+    "summary": "HN story with 63 points and 29 comments.",
+    "source": "hacker_news",
+    "category": "news",
+    "relevance": 60,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 63,
+    "tags": [],
+    "scraped_at": "2026-12-23T20:41:53+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.30946v1",
@@ -1759,7 +1625,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-18T15:12:33+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.29723v1",
@@ -1777,7 +1643,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-17T22:03:40+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.29399v1",
@@ -1794,7 +1660,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-17T18:52:22+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32767v1",
@@ -1812,7 +1678,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-17T09:03:04+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25904v1",
@@ -1829,43 +1695,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-16T05:10:52+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.24075v1",
-    "hash": "9daf46499d2e5b33",
-    "title": "Measurable planning signals rarely govern action in chain-of-thought language agents",
-    "summary": "Language models increasingly act through external tools, altering the environments on which later actions depend. Predic",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-15T09:21:12+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.15628v1",
-    "hash": "f530fcbfa2a2d45d",
-    "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
-    "summary": "Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "security",
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-09T17:52:39+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://mistral.ai/news/mistral-5/",
@@ -1880,22 +1710,22 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-17T12:00:06+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://huggingface.co/blog/smolswarm",
-    "hash": "41ca1e71c1d1023b",
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "summary": "New post from Hugging Face.",
-    "source": "rss_blog",
-    "category": "framework",
-    "relevance": 70,
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "hash": "0d031580265256b3",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desk",
+    "source": "hacker_news",
+    "category": "news",
+    "relevance": 60,
     "hot": "stable",
     "breaking": false,
-    "stars": null,
+    "stars": 518,
     "tags": [],
-    "scraped_at": "2026-12-17T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-23T08:57:45+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/gpt-ada-physics",
@@ -1910,7 +1740,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-21T06:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -1927,7 +1757,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-21T17:08:49+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/market-beyond-your-means",
@@ -1942,7 +1772,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-18T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/animating-worlds",
@@ -1957,7 +1787,24 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-23T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "hash": "4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for ali",
+    "source": "rss_blog",
+    "category": "news",
+    "relevance": 55,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-23T00:00:00+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -1974,7 +1821,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-22T19:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/openai-safety-cases-update",
@@ -1989,7 +1836,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-22T12:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -2004,7 +1851,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-22T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -2019,7 +1866,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-21T18:12:39+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/voyager",
@@ -2034,7 +1881,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-21T14:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/next-generation-game-development",
@@ -2049,7 +1896,22 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-21T05:44:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "hash": "8d12fe1fc95325c9",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they me",
+    "source": "rss_blog",
+    "category": "news",
+    "relevance": 55,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [],
+    "scraped_at": "2026-12-21T00:00:00+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -2066,39 +1928,7 @@
       "security"
     ],
     "scraped_at": "2026-12-21T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "hash": "8d12fe1fc95325c9",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they me",
-    "source": "rss_blog",
-    "category": "news",
-    "relevance": 55,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [],
-    "scraped_at": "2026-12-21T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "hash": "30bc467cf00aa228",
-    "title": "From better models to faster inference with Etched",
-    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of ",
-    "source": "rss_blog",
-    "category": "news",
-    "relevance": 59,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "inference"
-    ],
-    "scraped_at": "2026-12-18T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -2115,7 +1945,24 @@
       "rag"
     ],
     "scraped_at": "2026-12-18T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
+  },
+  {
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "hash": "30bc467cf00aa228",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of ",
+    "source": "rss_blog",
+    "category": "news",
+    "relevance": 59,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "inference"
+    ],
+    "scraped_at": "2026-12-18T00:00:00+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -2132,7 +1979,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-17T19:24:18+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/human-oversight-of-ai-research",
@@ -2149,7 +1996,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-18T11:30:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -2164,7 +2011,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-18T08:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -2179,7 +2026,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-18T08:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/business/customer-stories/qodo",
@@ -2194,22 +2041,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-18T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "hash": "ee706ac258555a12",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "summary": "New post from Hugging Face.",
-    "source": "rss_blog",
-    "category": "news",
-    "relevance": 55,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [],
-    "scraped_at": "2026-12-17T17:52:43+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
     "url": "https://openai.com/index/global-post-election-report",
@@ -2224,27 +2056,12 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-17T17:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   },
   {
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "hash": "a9e79e8ade0e8634",
-    "title": "PerfectTed is making AI everyone\u2019s advantage",
-    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its ",
-    "source": "rss_blog",
-    "category": "news",
-    "relevance": 55,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [],
-    "scraped_at": "2026-12-17T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
-  },
-  {
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-    "hash": "995fb32450b59999",
-    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "hash": "ee706ac258555a12",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "summary": "New post from Hugging Face.",
     "source": "rss_blog",
     "category": "news",
@@ -2253,7 +2070,7 @@
     "breaking": false,
     "stars": null,
     "tags": [],
-    "scraped_at": "2026-12-17T00:00:00+00:00",
-    "scored_at": "2026-12-23T22:28:40.992277+00:00"
+    "scraped_at": "2026-12-17T17:52:43+00:00",
+    "scored_at": "2026-12-24T04:31:22.531475+00:00"
   }
 ]
