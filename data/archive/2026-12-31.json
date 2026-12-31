@@ -1,5 +1,94 @@
 [
   {
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "hash": "668711a6e1072822",
+    "title": "headroomlabs-ai / headroom",
+    "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 97,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 82848,
+    "tags": [
+      "agents",
+      "rag",
+      "mcp",
+      "llm"
+    ],
+    "scraped_at": "2026-12-31T13:45:29.961042+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "hash": "81a7dc557ad3e7bb",
+    "title": "Ebony-Vinyl / dsh-our-free-model",
+    "summary": "\u65e0\u9700\u5176\u5b83\u64cd\u4f5c\uff0c\u5b89\u88c5\u5373\u53ef\u514d\u8d39\u4f7f\u7528kimi k3.1pro\uff0cdeepseek v4.1 flash\u7b49\u524d\u6cbf\u6a21\u578b\uff0c\u5b8c\u5168\u514d\u8d39\u4e0d\u9650\u91cf\uff0c\u672c\u5730 AI \u8def\u7531\u7f51\u5173 + Agent \u5ba2\u6237\u7aef\u63a5\u7ba1\uff1a\u590d\u7528\u5404\u5bb6\u5ba2\u6237\u7aef\u767b\u5f55\u6001\uff0c\u4e00\u952e\u4e3a\u4f60\u8bbe\u5907\u672c\u5730\u7684agent\u63a5\u5165 170+ \u5bb6",
+    "source": "github_trending",
+    "category": "model",
+    "relevance": 95,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 103711,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:31.047672+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/ruvnet/ruflo",
+    "hash": "c60b77ce50fb8910",
+    "title": "ruvnet / ruflo",
+    "summary": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers",
+    "source": "github_trending",
+    "category": "framework",
+    "relevance": 94,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 85806,
+    "tags": [
+      "agents",
+      "rag"
+    ],
+    "scraped_at": "2026-12-31T13:45:32.297928+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "hash": "8703b76429c37137",
+    "title": "ZhuLinsen / daily_stock_analysis",
+    "summary": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source marke",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 89,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 79200,
+    "tags": [
+      "llm"
+    ],
+    "scraped_at": "2026-12-31T13:45:29.960221+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/nexu-io/openmotion",
+    "hash": "87ffcab40da742cb",
+    "title": "nexu-io / openmotion",
+    "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 89,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 21849,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:32.297468+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
     "url": "https://github.com/unslothai/unsloth",
     "hash": "1970f2aab6a882fb",
     "title": "unslothai / unsloth",
@@ -9,81 +98,80 @@
     "relevance": 99,
     "hot": "rising",
     "breaking": false,
-    "stars": 86071,
+    "stars": 86160,
     "tags": [
       "llm",
       "inference"
     ],
-    "scraped_at": "2026-12-31T04:40:22.475813+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.961289+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/opendatalab/MinerU",
-    "hash": "a00764589e2321fb",
-    "title": "opendatalab / MinerU",
-    "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 88,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 89927,
-    "tags": [
-      "agents",
-      "llm"
-    ],
-    "scraped_at": "2026-12-31T04:40:22.474046+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/infiniflow/ragflow",
-    "hash": "5ff4bf30ae94874f",
-    "title": "infiniflow / ragflow",
-    "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 88,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 97304,
-    "tags": [
-      "agents",
-      "rag"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.208063+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/heygen-com/hyperframes",
-    "hash": "6e18aa23e1f0d144",
-    "title": "heygen-com / hyperframes",
-    "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studi",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "hash": "cc3eedd955ecc928",
+    "title": "KeygraphHQ / shannon",
+    "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e",
     "source": "github_trending",
     "category": "tool",
     "relevance": 85,
     "hot": "rising",
     "breaking": false,
-    "stars": 117186,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:25.064012+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "stars": 55794,
+    "tags": [
+      "security"
+    ],
+    "scraped_at": "2026-12-31T13:45:32.295988+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/obra/superpowers",
-    "hash": "8c6014a36ca90e3f",
-    "title": "obra / superpowers",
-    "summary": "An agentic skills framework & software development methodology that works.",
+    "url": "https://github.com/MakazhanAlpamys/Soup",
+    "hash": "82f6447f851685ec",
+    "title": "MakazhanAlpamys / Soup",
+    "summary": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 346234,
+    "stars": 11490,
+    "tags": [
+      "llm",
+      "fine-tuning"
+    ],
+    "scraped_at": "2026-12-31T13:45:29.959778+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "hash": "b88590c43555a909",
+    "title": "mvanhorn / last30days-skill",
+    "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 89118,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.208750+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.961472+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/bilawalsidhu/gods-eye-view",
+    "hash": "f3d0d1f85de671d5",
+    "title": "bilawalsidhu / gods-eye-view",
+    "summary": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligenc",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 70859,
+    "tags": [],
+    "scraped_at": "2026-12-31T13:45:31.048826+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://github.com/bytedance/deer-flow",
@@ -95,69 +183,31 @@
     "relevance": 89,
     "hot": "rising",
     "breaking": false,
-    "stars": 87900,
+    "stars": 88050,
     "tags": [
       "agents",
       "rag"
     ],
-    "scraped_at": "2026-12-31T04:40:22.474739+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.959527+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/koala73/worldmonitor",
-    "hash": "5fce3c914fe93bcc",
-    "title": "koala73 / worldmonitor",
-    "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping ch",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 89,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 96594,
-    "tags": [
-      "mcp"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.065749+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/0x4m4/hexstrike-ai",
-    "hash": "0159e9e3e498433b",
-    "title": "0x4m4 / hexstrike-ai",
-    "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+",
+    "url": "https://github.com/opendatalab/MinerU",
+    "hash": "a00764589e2321fb",
+    "title": "opendatalab / MinerU",
+    "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 88,
     "hot": "rising",
     "breaking": false,
-    "stars": 17524,
+    "stars": 90271,
     "tags": [
       "agents",
-      "mcp",
-      "llm",
-      "security",
-      "code-generation"
+      "llm"
     ],
-    "scraped_at": "2026-12-31T04:40:22.474968+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/cheaper-inference/OmniRoute",
-    "hash": "385c19a396dc45ae",
-    "title": "cheaper-inference / OmniRoute",
-    "summary": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart r",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 88,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 98137,
-    "tags": [
-      "inference",
-      "code-generation"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.064469+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.959070+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -169,130 +219,162 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 15024,
+    "stars": 15559,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:22.473386+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.958814+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "hash": "3aa32745f514d339",
-    "title": "BitterSecurity / Decepticon",
-    "summary": "Autonomous Hacking Agent for Red Team",
+    "url": "https://github.com/soxoj/maigret",
+    "hash": "6d84c860baa5311d",
+    "title": "soxoj / maigret",
+    "summary": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 32332,
+    "stars": 42646,
+    "tags": [],
+    "scraped_at": "2026-12-31T13:45:29.959335+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "hash": "9207e699adc3a415",
+    "title": "huggingface / speech-to-speech",
+    "summary": "Build voice agents with open-source models",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 14271,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:29.960411+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "hash": "9c15e014464735eb",
+    "title": "cloudflare / security-audit-skill",
+    "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 91483,
     "tags": [
       "agents",
       "security"
     ],
-    "scraped_at": "2026-12-31T04:40:22.473806+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:31.047360+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "hash": "ec2b8bd43eefd65f",
-    "title": "NousResearch / hermes-agent",
-    "summary": "The agent that grows with you",
+    "url": "https://github.com/decolua/9router",
+    "hash": "e89892834986866d",
+    "title": "decolua / 9router",
+    "summary": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via ",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 278334,
+    "stars": 33808,
     "tags": [
-      "agents"
+      "code-generation"
     ],
-    "scraped_at": "2026-12-31T04:40:22.474514+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:31.048173+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/Panniantong/Agent-Reach",
-    "hash": "b6bb9341088f0954",
-    "title": "Panniantong / Agent-Reach",
-    "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongSh",
+    "url": "https://github.com/schlagmichdoch/PairDrop",
+    "hash": "482f4a936c27f45f",
+    "title": "schlagmichdoch / PairDrop",
+    "summary": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 131364,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:22.475191+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/coreyhaines31/marketingskills",
-    "hash": "8bf41c2345f4ad80",
-    "title": "coreyhaines31 / marketingskills",
-    "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 70074,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:23.785866+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "hash": "38c3408d933af173",
-    "title": "DietrichGebert / ponytail",
-    "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 222779,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:23.786542+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/firecrawl/firecrawl",
-    "hash": "e9dbf459bd01dca3",
-    "title": "firecrawl / firecrawl",
-    "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 226575,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.062651+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/pingdotgg/t3code",
-    "hash": "553e1cc54ebc8182",
-    "title": "pingdotgg / t3code",
-    "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 118643,
+    "stars": 12142,
     "tags": [],
-    "scraped_at": "2026-12-31T04:40:25.064689+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:31.048407+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "hash": "291d5eb46511b79f",
+    "title": "Leonxlnx / taste-skill",
+    "summary": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pa",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 135763,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:31.048644+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/citrolabs/ego-lite",
+    "hash": "dbbcb182b33b2dd8",
+    "title": "citrolabs / ego-lite",
+    "summary": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 30746,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:31.049008+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/nocobase/nocobase",
+    "hash": "9d32d4ef935a7f32",
+    "title": "nocobase / nocobase",
+    "summary": "NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 25492,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:32.297277+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/mastra-ai/mastra",
+    "hash": "c597b1a88f392da5",
+    "title": "mastra-ai / mastra",
+    "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 30445,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:32.298125+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://github.com/mattpocock/skills",
@@ -304,147 +386,81 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 362640,
+    "stars": 363176,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.207465+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:33.213951+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/pbakaus/impeccable",
-    "hash": "ec673bd7694d3a65",
-    "title": "pbakaus / impeccable",
-    "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "hash": "ec2b8bd43eefd65f",
+    "title": "NousResearch / hermes-agent",
+    "summary": "The agent that grows with you",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 134179,
+    "stars": 278490,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.207786+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.960601+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/togg53192-cmd/jailbreaks",
-    "hash": "8a65a0a78a368085",
-    "title": "togg53192-cmd / jailbreaks",
-    "summary": "LIST OF ALL MY JAILBREAKS",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "hash": "3aa32745f514d339",
+    "title": "BitterSecurity / Decepticon",
+    "summary": "Autonomous Hacking Agent for Red Team",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 33187,
-    "tags": [
-      "security"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.209253+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/anhao/ai-pose-gallery-zh",
-    "hash": "eea6fa6e160f5eae",
-    "title": "anhao / ai-pose-gallery-zh",
-    "summary": "Open-source AI Character Reference Workbench & ComfyUI Plugin \u2014 4-in-1 gallery with 1,000 Original Character Sheets (3-v",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 85,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 13450,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:25.065137+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/NVIDIA/SkillSpector",
-    "hash": "98255810d4c42dd8",
-    "title": "NVIDIA / SkillSpector",
-    "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 31274,
+    "stars": 32822,
     "tags": [
       "agents",
-      "mcp",
       "security"
     ],
-    "scraped_at": "2026-12-31T04:40:22.476461+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.960854+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/yushui2022/Moltskin-Browser",
-    "hash": "24298949f1e6504f",
-    "title": "yushui2022 / Moltskin-Browser",
-    "summary": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for A",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 79,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 2898,
-    "tags": [
-      "agents",
-      "mcp"
-    ],
-    "scraped_at": "2026-12-31T04:40:22.474278+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/addyosmani/agent-skills",
-    "hash": "dae9f02535f7c22f",
-    "title": "addyosmani / agent-skills",
-    "summary": "Production-grade engineering skills for AI coding agents.",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "hash": "8bf41c2345f4ad80",
+    "title": "coreyhaines31 / marketingskills",
+    "summary": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 127614,
+    "stars": 70300,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:23.786228+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:31.047911+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/heydamir/unslop",
-    "hash": "78e49b200426b4d3",
-    "title": "heydamir / unslop",
-    "summary": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "hash": "e9dbf459bd01dca3",
+    "title": "firecrawl / firecrawl",
+    "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 35685,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:23.787473+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/vercel-labs/skills",
-    "hash": "3888c0e3209644c8",
-    "title": "vercel-labs / skills",
-    "summary": "The open agent skills tool - npx skills",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 45846,
+    "stars": 226979,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.063704+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:32.296232+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://github.com/l0ng-ai/openidea",
@@ -456,45 +472,92 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 18197,
+    "stars": 18312,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.065519+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:32.297090+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
-    "url": "https://github.com/EveryInc/compound-engineering-plugin",
-    "hash": "47dca59f5e85d3b9",
-    "title": "EveryInc / compound-engineering-plugin",
-    "summary": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 85,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 26594,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:25.064909+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/jackwener/OpenCLI",
-    "hash": "3113b966f9473d7b",
-    "title": "jackwener / OpenCLI",
-    "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site ",
+    "url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
+    "hash": "3b017fd121e014ee",
+    "title": "uernamezzj / WorkBuddy-Prompt-Patcher",
+    "summary": "WorkBuddy desktop client system prompt backup/patching/customization tool",
     "source": "github_trending",
     "category": "repo",
-    "relevance": 84,
-    "hot": "stable",
+    "relevance": 75,
+    "hot": "rising",
     "breaking": false,
-    "stars": 33982,
+    "stars": 2117,
+    "tags": [],
+    "scraped_at": "2026-12-31T13:45:29.961744+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/EthanYoQ/Pagekin",
+    "hash": "2dc8adeb31d5d57a",
+    "title": "EthanYoQ / Pagekin",
+    "summary": "\u4e66\u7ae5 Pagekin\uff0c\u514d\u8d39 AI \u5c0f\u8bf4\u5199\u4f5c\u8f6f\u4ef6\uff0c\u9002\u5408\u957f\u7bc7\u5c0f\u8bf4\u548c\u7f51\u6587\u5199\u4f5c\u3002Free, open-source AI novel writing software for Windows and macOS. \u7528\u7ae0\u8282\u84dd\u56fe\u3001\u4eba\u7269\u65f6\u95f4\u7ebf\u548c\u4f0f\u7b14\u8ffd\u8e2a\u63a8",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 4118,
+    "tags": [],
+    "scraped_at": "2026-12-31T13:45:32.297668+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "hash": "232d8b150966bc06",
+    "title": "hatchet-dev / hatchet",
+    "summary": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 8622,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-31T13:45:33.214434+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "hash": "24298949f1e6504f",
+    "title": "yushui2022 / Moltskin-Browser",
+    "summary": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for A",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 79,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 3087,
     "tags": [
       "agents",
       "mcp"
     ],
-    "scraped_at": "2026-12-31T04:40:23.787016+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:29.959967+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://github.com/shinyobjectz/raea",
+    "hash": "63f784d06acc8e23",
+    "title": "shinyobjectz / raea",
+    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and T",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 9062,
+    "tags": [],
+    "scraped_at": "2026-12-31T13:45:32.296424+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://github.com/Bennettxai/FounderOS",
@@ -506,12 +569,12 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 3145,
+    "stars": 3193,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2026-12-31T04:40:25.064235+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scraped_at": "2026-12-31T13:45:32.296608+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.47942v1",
@@ -530,104 +593,7 @@
       "inference"
     ],
     "scraped_at": "2026-12-30T07:47:44+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/tradermonty/claude-trading-skills",
-    "hash": "f9da1acd54ca3864",
-    "title": "tradermonty / claude-trading-skills",
-    "summary": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 11486,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:22.475516+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/earthtojake/text-to-cad",
-    "hash": "05a74004d0aa7653",
-    "title": "earthtojake / text-to-cad",
-    "summary": "Design physical products with AI",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 29640,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:22.476112+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/DavidHDev/react-bits",
-    "hash": "3324c5047354e53c",
-    "title": "DavidHDev / react-bits",
-    "summary": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building stand",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 55607,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:23.787240+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/CopilotKit/OpenBot",
-    "hash": "229b322ed982d40b",
-    "title": "CopilotKit / OpenBot",
-    "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack:",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 17177,
-    "tags": [
-      "agents",
-      "code-generation"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.062922+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/shinyobjectz/raea",
-    "hash": "63f784d06acc8e23",
-    "title": "shinyobjectz / raea",
-    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and T",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 8821,
-    "tags": [],
-    "scraped_at": "2026-12-31T04:40:25.063385+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/thisnick/agent-wechat",
-    "hash": "3732e2c296062702",
-    "title": "thisnick / agent-wechat",
-    "summary": "Paused. Updates: thisnick.me/updates",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 5794,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.208288+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46586v1",
@@ -645,7 +611,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-29T13:27:45+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45556v1",
@@ -664,7 +630,64 @@
       "llm"
     ],
     "scraped_at": "2026-12-28T21:00:07+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.49042v1",
+    "hash": "93110b53f08e7038",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T18:24:34+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48363v1",
+    "hash": "9b0531c694b5b7f7",
+    "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+    "summary": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "evaluation",
+      "reasoning"
+    ],
+    "scraped_at": "2026-12-30T12:33:22+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48312v1",
+    "hash": "92f14232c5cea8eb",
+    "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+    "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating enviro",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 83,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "rag",
+      "robotics"
+    ],
+    "scraped_at": "2026-12-30T12:00:15+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.47513v1",
@@ -681,7 +704,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-30T00:29:52+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46434v1",
@@ -699,7 +722,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-29T11:37:21+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.41820v1",
@@ -719,7 +742,25 @@
       "inference"
     ],
     "scraped_at": "2026-12-25T06:10:54+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38522v1",
+    "hash": "4780180f9d04b142",
+    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
+    "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applicatio",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 91,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "mcp",
+      "llm"
+    ],
+    "scraped_at": "2026-12-23T08:00:34+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46021v1",
@@ -738,7 +779,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-29T06:20:35+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45939v1",
@@ -756,25 +797,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-29T04:52:33+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.38522v1",
-    "hash": "4780180f9d04b142",
-    "title": "Beyond the Protocol: Understanding and Addressing Issues in Model Context Protocol Application Development",
-    "summary": "The Model Context Protocol (MCP) provides a standardized interface for integrating Large Language Model (LLM) applicatio",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 91,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "mcp",
-      "llm"
-    ],
-    "scraped_at": "2026-12-23T08:00:34+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.43034v1",
@@ -794,41 +817,7 @@
       "security"
     ],
     "scraped_at": "2026-12-26T21:00:34+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/rlaope/oh-my-hermes",
-    "hash": "be80ae1bec07939f",
-    "title": "rlaope / oh-my-hermes",
-    "summary": "\u269a The coding agent, memory and desktop built for hermes",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 6980,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:22.476763+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/flyhero/antumi",
-    "hash": "2f609a4f9372bf38",
-    "title": "flyhero / antumi",
-    "summary": "\u591aAgent\u5de5\u4f5c\u53f0\uff0c\u989d\u5ea6\u770b\u5f97\u89c1\u3001\u7528\u5b8c\u4e0d\u65ad\u6863\u3001\u591a\u4e2aAgent\u76f8\u4e92\u534f\u4f5c\uff0c\u591a\u4efb\u52a1\u5e76\u884c\u5f00\u53d1\u3002| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quot",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 1655,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2026-12-31T04:40:25.063157+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45247v1",
@@ -845,7 +834,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-28T17:49:44+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.42876v1",
@@ -863,7 +852,61 @@
       "rag"
     ],
     "scraped_at": "2026-12-26T15:15:09+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.49102v1",
+    "hash": "e692d1ab9a7be63c",
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how ",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T18:47:00+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48936v1",
+    "hash": "14a5fe185a9eb7c5",
+    "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+    "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ens",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T17:33:06+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48915v1",
+    "hash": "b8b8df8d3518aea6",
+    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+    "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 app",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T17:25:50+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.44789v1",
@@ -881,7 +924,7 @@
       "security"
     ],
     "scraped_at": "2026-12-28T12:52:25+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48582v1",
@@ -899,7 +942,100 @@
       "robotics"
     ],
     "scraped_at": "2026-12-30T14:57:04+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48435v1",
+    "hash": "83a3600f70816ee4",
+    "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
+    "summary": "Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation-",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "security"
+    ],
+    "scraped_at": "2026-12-30T13:22:29+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48433v1",
+    "hash": "bb32c0899e7b453f",
+    "title": "Can LLM agents collaborate rationally under a budget?",
+    "summary": "With limited resources, collaborating agents must decide what to share and how to use what they learn while balancing co",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "evaluation"
+    ],
+    "scraped_at": "2026-12-30T13:21:25+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48376v1",
+    "hash": "e62c41e3650f6f41",
+    "title": "Survival of the Strongest? Power, Institutions, and Communication in Societies of LLM Agents",
+    "summary": "Stronger models and richer communication are expected to foster cooperation in LLM societies, yet under scarcity they ca",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm",
+      "evaluation"
+    ],
+    "scraped_at": "2026-12-30T12:43:56+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48328v1",
+    "hash": "a8001b18f8899726",
+    "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
+    "summary": "Tool-using LLM agents must follow procedures, such as verifying a customer before a refund. A runtime shield compiled fr",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T12:12:37+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48281v1",
+    "hash": "dac7b3eb75e46ae9",
+    "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+    "summary": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can sho",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "llm"
+    ],
+    "scraped_at": "2026-12-30T11:38:29+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.43880v1",
@@ -917,7 +1053,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-27T19:00:09+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46463v1",
@@ -934,7 +1070,7 @@
       "prompt-engineering"
     ],
     "scraped_at": "2026-12-29T12:02:59+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.41101v1",
@@ -952,7 +1088,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-24T15:11:43+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.29724v2",
@@ -970,7 +1106,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-17T22:03:50+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23474v1",
@@ -989,7 +1125,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-15T00:04:37+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.22224v1",
@@ -1008,7 +1144,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-14T13:19:06+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.21382v2",
@@ -1027,7 +1163,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-14T02:52:52+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.18401v2",
@@ -1046,7 +1182,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-11T12:05:07+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.16868v1",
@@ -1065,7 +1201,7 @@
       "security"
     ],
     "scraped_at": "2026-12-10T14:52:02+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06553v1",
@@ -1084,7 +1220,58 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T21:31:48+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48927v1",
+    "hash": "f934a372ef46f607",
+    "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+    "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-30T17:30:49+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48797v1",
+    "hash": "4c4f6219b556320e",
+    "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+    "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes appa",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-30T16:34:07+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48637v1",
+    "hash": "0ae529a74fbe4243",
+    "title": "Arterial: Practical and Complete Multi-Agent Path Finding in Polynomial Time",
+    "summary": "Polynomial-time algorithms with completeness guarantees -- such as TASS and PMR -- are often overlooked in the literatur",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-30T15:24:44+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48528v1",
@@ -1101,7 +1288,24 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-30T14:26:05+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.48285v1",
+    "hash": "a8958528f99457ef",
+    "title": "ChemScientistBench: can AI agents work as computational chemists?",
+    "summary": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2026-12-30T11:40:10+00:00",
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48049v1",
@@ -1116,7 +1320,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-30T09:08:45+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40152v1",
@@ -1136,7 +1340,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T01:34:33+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32906v1",
@@ -1155,7 +1359,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-20T05:57:44+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33110v1",
@@ -1173,7 +1377,7 @@
       "security"
     ],
     "scraped_at": "2026-12-20T10:36:49+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.42692v1",
@@ -1191,7 +1395,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-26T10:08:44+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.38583v1",
@@ -1209,7 +1413,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-23T08:36:53+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.34681v1",
@@ -1226,7 +1430,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-21T12:42:52+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33793v1",
@@ -1245,7 +1449,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-21T00:52:07+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32448v1",
@@ -1263,7 +1467,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-19T17:49:26+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40242v1",
@@ -1280,7 +1484,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-24T03:32:14+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25397v1",
@@ -1298,7 +1502,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-15T19:37:56+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19621v1",
@@ -1316,7 +1520,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-12T04:05:49+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07061v2",
@@ -1333,7 +1537,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-04T08:23:56+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.42266v1",
@@ -1350,7 +1554,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-25T16:32:42+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40886v1",
@@ -1367,7 +1571,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T12:22:14+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40646v1",
@@ -1384,7 +1588,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T09:15:20+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.38979v1",
@@ -1401,7 +1605,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-23T12:23:35+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.35873v2",
@@ -1418,7 +1622,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-21T21:27:06+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32317v1",
@@ -1435,7 +1639,7 @@
       "security"
     ],
     "scraped_at": "2026-12-19T15:45:43+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.39857v1",
@@ -1452,25 +1656,6 @@
       "multimodal"
     ],
     "scraped_at": "2026-12-23T19:15:07+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
-  },
-  {
-    "url": "https://github.com/colombo-77/trapman",
-    "hash": "ed9098a7bc84453f",
-    "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-    "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for at",
-    "source": "hacker_news",
-    "category": "repo",
-    "relevance": 65,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 191,
-    "tags": [
-      "agents",
-      "security",
-      "reasoning"
-    ],
-    "scraped_at": "2026-12-29T11:30:35+00:00",
-    "scored_at": "2026-12-31T04:40:35.164953+00:00"
+    "scored_at": "2026-12-31T13:45:37.334341+00:00"
   }
 ]
