@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://github.com/unslothai/unsloth",
-    "hash": "1970f2aab6a882fb",
-    "title": "unslothai / unsloth",
-    "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "source": "github_trending",
-    "category": "model",
-    "relevance": 99,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 86574,
-    "tags": [
-      "llm",
-      "inference"
-    ],
-    "scraped_at": "2027-01-01T23:06:47.434855+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
     "url": "https://github.com/0x0funky/agent-sprite-forge",
     "hash": "359808d7ce0b692e",
     "title": "0x0funky / agent-sprite-forge",
@@ -27,12 +9,12 @@
     "relevance": 95,
     "hot": "rising",
     "breaking": false,
-    "stars": 16673,
+    "stars": 16789,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:47.436996+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.587298+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/tt-a1i/archify",
@@ -44,48 +26,49 @@
     "relevance": 94,
     "hot": "rising",
     "breaking": false,
-    "stars": 116777,
+    "stars": 116881,
     "tags": [
       "agents",
       "mcp"
     ],
-    "scraped_at": "2027-01-01T23:06:48.367852+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.548444+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
-    "url": "https://github.com/headroomlabs-ai/headroom",
-    "hash": "668711a6e1072822",
-    "title": "headroomlabs-ai / headroom",
-    "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%",
+    "url": "https://github.com/michael-denyer/pstack-claude",
+    "hash": "57ecd5833b895331",
+    "title": "michael-denyer / pstack-claude",
+    "summary": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, Open",
     "source": "github_trending",
-    "category": "tool",
-    "relevance": 97,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 82921,
-    "tags": [
-      "agents",
-      "rag",
-      "mcp",
-      "llm"
-    ],
-    "scraped_at": "2027-01-01T23:06:47.437484+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/stanfordnlp/dspy",
-    "hash": "a79ac563bcbf7f50",
-    "title": "stanfordnlp / dspy",
-    "summary": "DSPy: The framework for programming\u2014not prompting\u2014language models",
-    "source": "github_trending",
-    "category": "framework",
+    "category": "model",
     "relevance": 90,
     "hot": "rising",
     "breaking": false,
-    "stars": 40092,
-    "tags": [],
-    "scraped_at": "2027-01-01T23:06:47.436110+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "stars": 5995,
+    "tags": [
+      "agents",
+      "code-generation"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.547026+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/unslothai/unsloth",
+    "hash": "1970f2aab6a882fb",
+    "title": "unslothai / unsloth",
+    "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "source": "github_trending",
+    "category": "model",
+    "relevance": 99,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 86658,
+    "tags": [
+      "llm",
+      "inference"
+    ],
+    "scraped_at": "2027-01-02T04:27:26.585435+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
@@ -97,62 +80,10 @@
     "relevance": 95,
     "hot": "rising",
     "breaking": false,
-    "stars": 23924,
+    "stars": 23958,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:48.366035+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/ruvnet/ruflo",
-    "hash": "c60b77ce50fb8910",
-    "title": "ruvnet / ruflo",
-    "summary": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers",
-    "source": "github_trending",
-    "category": "framework",
-    "relevance": 94,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 85948,
-    "tags": [
-      "agents",
-      "rag"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.536229+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/mattpocock/skills",
-    "hash": "637c99109af31ed2",
-    "title": "mattpocock / skills",
-    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 364742,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.669505+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/KeygraphHQ/shannon",
-    "hash": "cc3eedd955ecc928",
-    "title": "KeygraphHQ / shannon",
-    "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 85,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 56430,
-    "tags": [
-      "security"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.534307+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.546563+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/heygen-com/hyperframes",
@@ -164,44 +95,45 @@
     "relevance": 85,
     "hot": "rising",
     "breaking": false,
-    "stars": 118199,
+    "stars": 118323,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:49.535109+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.660164+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
-    "url": "https://github.com/AlexsJones/llmfit",
-    "hash": "234088bc43763aa2",
-    "title": "AlexsJones / llmfit",
-    "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 84,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 42448,
-    "tags": [
-      "llm"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.670152+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/koala73/worldmonitor",
-    "hash": "5fce3c914fe93bcc",
-    "title": "koala73 / worldmonitor",
-    "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping ch",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "hash": "668711a6e1072822",
+    "title": "headroomlabs-ai / headroom",
+    "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%",
     "source": "github_trending",
     "category": "tool",
-    "relevance": 89,
+    "relevance": 97,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 82937,
+    "tags": [
+      "agents",
+      "rag",
+      "mcp",
+      "llm"
+    ],
+    "scraped_at": "2027-01-02T04:27:26.587696+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/stanfordnlp/dspy",
+    "hash": "a79ac563bcbf7f50",
+    "title": "stanfordnlp / dspy",
+    "summary": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+    "source": "github_trending",
+    "category": "framework",
+    "relevance": 90,
     "hot": "rising",
     "breaking": false,
-    "stars": 96751,
-    "tags": [
-      "mcp"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.535996+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "stars": 40148,
+    "tags": [],
+    "scraped_at": "2027-01-02T04:27:26.586545+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/opendatalab/MinerU",
@@ -213,13 +145,31 @@
     "relevance": 88,
     "hot": "rising",
     "breaking": false,
-    "stars": 90997,
+    "stars": 91054,
     "tags": [
       "agents",
       "llm"
     ],
-    "scraped_at": "2027-01-01T23:06:47.436335+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.586749+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/ruvnet/ruflo",
+    "hash": "c60b77ce50fb8910",
+    "title": "ruvnet / ruflo",
+    "summary": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers",
+    "source": "github_trending",
+    "category": "framework",
+    "relevance": 94,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 85966,
+    "tags": [
+      "agents",
+      "rag"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.661182+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/t8y2/motty",
@@ -231,12 +181,12 @@
     "relevance": 84,
     "hot": "rising",
     "breaking": false,
-    "stars": 6880,
+    "stars": 7021,
     "tags": [
       "mcp"
     ],
-    "scraped_at": "2027-01-01T23:06:49.669834+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.798875+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/soxoj/maigret",
@@ -248,27 +198,10 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 43712,
+    "stars": 43877,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:47.434467+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/huggingface/speech-to-speech",
-    "hash": "9207e699adc3a415",
-    "title": "huggingface / speech-to-speech",
-    "summary": "Build voice agents with open-source models",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 14730,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2027-01-01T23:06:47.435094+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.585108+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/DavidHDev/react-bits",
@@ -280,12 +213,12 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 56640,
+    "stars": 56832,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:48.365761+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.546305+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/firecrawl/firecrawl",
@@ -297,27 +230,63 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 228291,
+    "stars": 228494,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:49.534027+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.659212+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
-    "url": "https://github.com/shinyobjectz/raea",
-    "hash": "63f784d06acc8e23",
-    "title": "shinyobjectz / raea",
-    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and T",
+    "url": "https://github.com/mattpocock/skills",
+    "hash": "637c99109af31ed2",
+    "title": "mattpocock / skills",
+    "summary": "Skills for Real Engineers. Straight from my .agents directory.",
     "source": "github_trending",
     "category": "repo",
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 10276,
-    "tags": [],
-    "scraped_at": "2027-01-01T23:06:49.534550+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "stars": 365051,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.798588+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "hash": "cc3eedd955ecc928",
+    "title": "KeygraphHQ / shannon",
+    "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 85,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 56527,
+    "tags": [
+      "security"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.659459+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/AlexsJones/llmfit",
+    "hash": "234088bc43763aa2",
+    "title": "AlexsJones / llmfit",
+    "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 84,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 42534,
+    "tags": [
+      "llm"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.799151+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/NVIDIA/SkillEvaluator",
@@ -329,30 +298,13 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 5825,
+    "stars": 5984,
     "tags": [
       "agents",
       "security"
     ],
-    "scraped_at": "2027-01-01T23:06:47.435329+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/Bennettxai/FounderOS",
-    "hash": "b8b3bccc2b9c9003",
-    "title": "Bennettxai / FounderOS",
-    "summary": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (c",
-    "source": "github_trending",
-    "category": "tool",
-    "relevance": 80,
-    "hot": "rising",
-    "breaking": false,
-    "stars": 3511,
-    "tags": [
-      "agents"
-    ],
-    "scraped_at": "2027-01-01T23:06:49.534871+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.585850+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -364,12 +316,29 @@
     "relevance": 89,
     "hot": "stable",
     "breaking": false,
-    "stars": 79293,
+    "stars": 79302,
     "tags": [
       "llm"
     ],
-    "scraped_at": "2027-01-01T23:06:47.435875+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.586336+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/koala73/worldmonitor",
+    "hash": "5fce3c914fe93bcc",
+    "title": "koala73 / worldmonitor",
+    "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping ch",
+    "source": "github_trending",
+    "category": "tool",
+    "relevance": 89,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 96762,
+    "tags": [
+      "mcp"
+    ],
+    "scraped_at": "2027-01-02T04:27:27.660966+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/CherryHQ/cherry-studio",
@@ -381,13 +350,30 @@
     "relevance": 89,
     "hot": "stable",
     "breaking": false,
-    "stars": 55057,
+    "stars": 55065,
     "tags": [
       "agents",
       "mcp"
     ],
-    "scraped_at": "2027-01-01T23:06:49.537527+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.662354+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "hash": "9207e699adc3a415",
+    "title": "huggingface / speech-to-speech",
+    "summary": "Build voice agents with open-source models",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 14828,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2027-01-02T04:27:26.585643+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/coreyhaines31/marketingskills",
@@ -399,12 +385,12 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 70581,
+    "stars": 70618,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:48.366948+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.547619+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/DuarteSantos8/openGym",
@@ -416,10 +402,25 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 28505,
+    "stars": 28529,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:48.367542+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.548145+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/shinyobjectz/raea",
+    "hash": "63f784d06acc8e23",
+    "title": "shinyobjectz / raea",
+    "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and T",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 80,
+    "hot": "rising",
+    "breaking": false,
+    "stars": 10369,
+    "tags": [],
+    "scraped_at": "2027-01-02T04:27:27.659668+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/iptv-org/iptv",
@@ -431,10 +432,10 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 148498,
+    "stars": 148520,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:49.536549+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.661470+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/genspark-ai/genoffice",
@@ -446,12 +447,12 @@
     "relevance": 80,
     "hot": "rising",
     "breaking": false,
-    "stars": 16448,
+    "stars": 16469,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:49.536778+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.661673+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50113v1",
@@ -472,42 +473,24 @@
       "security"
     ],
     "scraped_at": "2026-12-31T09:20:17+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
-    "url": "https://github.com/hatchet-dev/hatchet",
-    "hash": "232d8b150966bc06",
-    "title": "hatchet-dev / hatchet",
-    "summary": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "url": "https://github.com/Bennettxai/FounderOS",
+    "hash": "b8b3bccc2b9c9003",
+    "title": "Bennettxai / FounderOS",
+    "summary": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (c",
     "source": "github_trending",
-    "category": "repo",
-    "relevance": 75,
-    "hot": "rising",
+    "category": "tool",
+    "relevance": 80,
+    "hot": "stable",
     "breaking": false,
-    "stars": 9117,
+    "stars": 3558,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:49.670884+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://github.com/yushui2022/Moltskin-Browser",
-    "hash": "24298949f1e6504f",
-    "title": "yushui2022 / Moltskin-Browser",
-    "summary": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for A",
-    "source": "github_trending",
-    "category": "repo",
-    "relevance": 79,
-    "hot": "stable",
-    "breaking": false,
-    "stars": 3344,
-    "tags": [
-      "agents",
-      "mcp"
-    ],
-    "scraped_at": "2027-01-01T23:06:47.437254+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.659948+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/zhayujie/CowAgent",
@@ -519,12 +502,12 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 48672,
+    "stars": 48678,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:47.435565+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.586054+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/decolua/9router",
@@ -536,12 +519,12 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 33859,
+    "stars": 33864,
     "tags": [
       "code-generation"
     ],
-    "scraped_at": "2027-01-01T23:06:48.366271+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.546769+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/github/awesome-copilot",
@@ -553,13 +536,13 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 42615,
+    "stars": 42622,
     "tags": [
       "agents",
       "code-generation"
     ],
-    "scraped_at": "2027-01-01T23:06:48.366525+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.547243+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/lucide-icons/lucide",
@@ -571,10 +554,10 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 26943,
+    "stars": 26946,
     "tags": [],
-    "scraped_at": "2027-01-01T23:06:49.535637+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.660648+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/l0ng-ai/openidea",
@@ -586,12 +569,12 @@
     "relevance": 80,
     "hot": "stable",
     "breaking": false,
-    "stars": 18420,
+    "stars": 18437,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:49.537297+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.662146+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.47942v1",
@@ -610,24 +593,24 @@
       "inference"
     ],
     "scraped_at": "2026-12-30T07:47:44+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
-    "url": "https://github.com/HarnessRouter/harnessrouter",
-    "hash": "1d803e47e2957e16",
-    "title": "HarnessRouter / harnessrouter",
-    "summary": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run C",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "hash": "232d8b150966bc06",
+    "title": "hatchet-dev / hatchet",
+    "summary": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
     "source": "github_trending",
     "category": "repo",
     "relevance": 75,
     "hot": "stable",
     "breaking": false,
-    "stars": 4933,
+    "stars": 9198,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:47.437746+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.799755+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50090v1",
@@ -647,7 +630,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-31T09:02:33+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.49805v1",
@@ -666,7 +649,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-31T05:08:38+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
@@ -678,12 +661,30 @@
     "relevance": 79,
     "hot": "stable",
     "breaking": false,
-    "stars": 6468,
+    "stars": 6471,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:47.436641+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:26.587006+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "hash": "24298949f1e6504f",
+    "title": "yushui2022 / Moltskin-Browser",
+    "summary": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for A",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 79,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 3360,
+    "tags": [
+      "agents",
+      "mcp"
+    ],
+    "scraped_at": "2027-01-02T04:27:26.587499+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.51000v1",
@@ -702,7 +703,7 @@
       "memory"
     ],
     "scraped_at": "2026-12-31T17:52:14+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50902v1",
@@ -719,7 +720,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-31T17:01:10+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50755v1",
@@ -737,7 +738,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-31T15:54:11+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46586v1",
@@ -755,7 +756,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-29T13:27:45+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50572v1",
@@ -773,7 +774,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-31T14:23:08+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50241v1",
@@ -792,26 +793,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-31T11:00:18+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.45556v1",
-    "hash": "9eecaab939587c43",
-    "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-    "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modelin",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": false,
-    "stars": null,
-    "tags": [
-      "agents",
-      "rag",
-      "llm"
-    ],
-    "scraped_at": "2026-12-28T21:00:07+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.41820v1",
@@ -831,7 +813,7 @@
       "inference"
     ],
     "scraped_at": "2026-12-25T06:10:54+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.38522v1",
@@ -849,7 +831,43 @@
       "llm"
     ],
     "scraped_at": "2026-12-23T08:00:34+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.45556v1",
+    "hash": "9eecaab939587c43",
+    "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+    "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modelin",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 87,
+    "hot": "stable",
+    "breaking": false,
+    "stars": null,
+    "tags": [
+      "agents",
+      "rag",
+      "llm"
+    ],
+    "scraped_at": "2026-12-28T21:00:07+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://github.com/HarnessRouter/harnessrouter",
+    "hash": "1d803e47e2957e16",
+    "title": "HarnessRouter / harnessrouter",
+    "summary": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run C",
+    "source": "github_trending",
+    "category": "repo",
+    "relevance": 75,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 4938,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2027-01-02T04:27:26.587899+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://github.com/flyhero/antumi",
@@ -861,12 +879,12 @@
     "relevance": 75,
     "hot": "stable",
     "breaking": false,
-    "stars": 1715,
+    "stars": 1719,
     "tags": [
       "agents"
     ],
-    "scraped_at": "2027-01-01T23:06:49.537003+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scraped_at": "2027-01-02T04:27:27.661875+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.47513v1",
@@ -883,7 +901,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-30T00:29:52+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.51184v1",
@@ -901,7 +919,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-31T18:57:20+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.51095v1",
@@ -922,7 +940,7 @@
       "robotics"
     ],
     "scraped_at": "2026-12-31T18:32:10+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50913v1",
@@ -940,7 +958,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-31T17:06:29+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50781v1",
@@ -958,7 +976,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-31T16:02:02+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46434v1",
@@ -976,7 +994,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-29T11:37:21+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46021v1",
@@ -995,7 +1013,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-29T06:20:35+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50030v1",
@@ -1012,7 +1030,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T08:07:43+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45939v1",
@@ -1030,7 +1048,25 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-29T04:52:33+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.42876v1",
+    "hash": "661aebc810f80456",
+    "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+    "summary": "In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval",
+    "source": "arxiv",
+    "category": "paper",
+    "relevance": 87,
+    "hot": "stable",
+    "breaking": true,
+    "stars": null,
+    "tags": [
+      "agents",
+      "rag"
+    ],
+    "scraped_at": "2026-12-26T15:15:09+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.43034v1",
@@ -1050,25 +1086,7 @@
       "security"
     ],
     "scraped_at": "2026-12-26T21:00:34+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
-  },
-  {
-    "url": "https://arxiv.org/abs/2612.42876v1",
-    "hash": "661aebc810f80456",
-    "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
-    "summary": "In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval",
-    "source": "arxiv",
-    "category": "paper",
-    "relevance": 87,
-    "hot": "stable",
-    "breaking": true,
-    "stars": null,
-    "tags": [
-      "agents",
-      "rag"
-    ],
-    "scraped_at": "2026-12-26T15:15:09+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.29724v2",
@@ -1086,7 +1104,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-17T22:03:50+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.23474v1",
@@ -1105,7 +1123,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-15T00:04:37+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.22224v1",
@@ -1124,7 +1142,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-14T13:19:06+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.21382v2",
@@ -1143,7 +1161,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-14T02:52:52+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.18401v2",
@@ -1162,7 +1180,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-11T12:05:07+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.16868v1",
@@ -1181,7 +1199,7 @@
       "security"
     ],
     "scraped_at": "2026-12-10T14:52:02+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.06553v1",
@@ -1200,7 +1218,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-03T21:31:48+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.45247v1",
@@ -1217,7 +1235,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-28T17:49:44+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.44789v1",
@@ -1235,7 +1253,7 @@
       "security"
     ],
     "scraped_at": "2026-12-28T12:52:25+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48582v1",
@@ -1253,7 +1271,7 @@
       "robotics"
     ],
     "scraped_at": "2026-12-30T14:57:04+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50540v1",
@@ -1271,7 +1289,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-30T11:44:06+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.43880v1",
@@ -1289,7 +1307,7 @@
       "rag"
     ],
     "scraped_at": "2026-12-27T19:00:09+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.51120v1",
@@ -1306,7 +1324,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T18:42:19+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50993v1",
@@ -1323,7 +1341,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T17:50:20+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50918v1",
@@ -1340,7 +1358,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T17:09:23+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.46463v1",
@@ -1357,7 +1375,7 @@
       "prompt-engineering"
     ],
     "scraped_at": "2026-12-29T12:02:59+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50532v1",
@@ -1374,7 +1392,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T14:02:21+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.50396v1",
@@ -1391,7 +1409,7 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T12:44:16+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40152v1",
@@ -1411,7 +1429,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T01:34:33+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32906v1",
@@ -1430,7 +1448,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-20T05:57:44+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33110v1",
@@ -1448,7 +1466,7 @@
       "security"
     ],
     "scraped_at": "2026-12-20T10:36:49+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48528v1",
@@ -1465,7 +1483,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-30T14:26:05+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.48049v1",
@@ -1480,7 +1498,7 @@
     "stars": null,
     "tags": [],
     "scraped_at": "2026-12-30T09:08:45+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.38583v1",
@@ -1498,7 +1516,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-23T08:36:53+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.34681v1",
@@ -1515,7 +1533,7 @@
       "llm"
     ],
     "scraped_at": "2026-12-21T12:42:52+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.33793v1",
@@ -1534,7 +1552,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-21T00:52:07+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.32448v1",
@@ -1552,7 +1570,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-19T17:49:26+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.42692v1",
@@ -1570,7 +1588,7 @@
       "evaluation"
     ],
     "scraped_at": "2026-12-26T10:08:44+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.25397v1",
@@ -1588,7 +1606,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-15T19:37:56+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.19621v1",
@@ -1606,7 +1624,7 @@
       "mcp"
     ],
     "scraped_at": "2026-12-12T04:05:49+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.07061v2",
@@ -1623,7 +1641,24 @@
       "mcp"
     ],
     "scraped_at": "2026-12-04T08:23:56+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51153304",
+    "hash": "a6201793f5872fef",
+    "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+    "summary": "Apologies for the 500th Claude post.I felt this was being under-discussed: both the Glistening Summit and Umber Finch fr",
+    "source": "hacker_news",
+    "category": "news",
+    "relevance": 60,
+    "hot": "stable",
+    "breaking": false,
+    "stars": 31,
+    "tags": [
+      "agents"
+    ],
+    "scraped_at": "2027-01-01T22:47:43+00:00",
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.42266v1",
@@ -1640,7 +1675,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-25T16:32:42+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40886v1",
@@ -1657,7 +1692,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T12:22:14+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.40646v1",
@@ -1674,7 +1709,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-24T09:15:20+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.38979v1",
@@ -1691,7 +1726,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-23T12:23:35+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://arxiv.org/abs/2612.35873v2",
@@ -1708,7 +1743,7 @@
       "reasoning"
     ],
     "scraped_at": "2026-12-21T21:27:06+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://henrygetz.github.io/PhotoBomb3D/",
@@ -1723,7 +1758,7 @@
     "stars": 54,
     "tags": [],
     "scraped_at": "2027-01-01T06:00:27+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   },
   {
     "url": "https://huggingface.co/blog/agentic-resource-discovery",
@@ -1740,6 +1775,6 @@
       "agents"
     ],
     "scraped_at": "2026-12-31T00:00:00+00:00",
-    "scored_at": "2027-01-01T23:06:57.513831+00:00"
+    "scored_at": "2027-01-02T04:27:29.780872+00:00"
   }
 ]
